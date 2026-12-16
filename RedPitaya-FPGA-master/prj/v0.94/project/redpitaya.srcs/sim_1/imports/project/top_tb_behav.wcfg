@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="top_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="top_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="170001fs"></ZoomEndTime>
+      <Cursor1Time time="65600fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="140"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wvobject fp_name="/top_tb/adc_clk" type="logic">
+      <obj_property name="ElementShortName">adc_clk</obj_property>
+      <obj_property name="ObjectShortName">adc_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/x_i" type="array">
+      <obj_property name="ElementShortName">x_i[13:0]</obj_property>
+      <obj_property name="ObjectShortName">x_i[13:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/y_o" type="array">
+      <obj_property name="ElementShortName">y_o[13:0]</obj_property>
+      <obj_property name="ObjectShortName">y_o[13:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/NUM_SAMPLES" type="array">
+      <obj_property name="ElementShortName">NUM_SAMPLES[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NUM_SAMPLES[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_x_i" type="array">
+      <obj_property name="ElementShortName">w_x_i[13:0]</obj_property>
+      <obj_property name="ObjectShortName">w_x_i[13:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_y_o" type="array">
+      <obj_property name="ElementShortName">w_y_o[13:0]</obj_property>
+      <obj_property name="ObjectShortName">w_y_o[13:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_u_z0" type="array">
+      <obj_property name="ElementShortName">w_u_z0[29:0]</obj_property>
+      <obj_property name="ObjectShortName">w_u_z0[29:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/r_x_z1" type="array">
+      <obj_property name="ElementShortName">r_x_z1[13:0]</obj_property>
+      <obj_property name="ObjectShortName">r_x_z1[13:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/r_x_z2" type="array">
+      <obj_property name="ElementShortName">r_x_z2[13:0]</obj_property>
+      <obj_property name="ObjectShortName">r_x_z2[13:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_u_z1" type="array">
+      <obj_property name="ElementShortName">w_u_z1[29:0]</obj_property>
+      <obj_property name="ObjectShortName">w_u_z1[29:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/r_u_z2" type="array">
+      <obj_property name="ElementShortName">r_u_z2[29:0]</obj_property>
+      <obj_property name="ObjectShortName">r_u_z2[29:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/r_B0_product" type="array">
+      <obj_property name="ElementShortName">r_B0_product[20:0]</obj_property>
+      <obj_property name="ObjectShortName">r_B0_product[20:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/r_B1_product" type="array">
+      <obj_property name="ElementShortName">r_B1_product[20:0]</obj_property>
+      <obj_property name="ObjectShortName">r_B1_product[20:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/r_B2_product" type="array">
+      <obj_property name="ElementShortName">r_B2_product[20:0]</obj_property>
+      <obj_property name="ObjectShortName">r_B2_product[20:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_A1_scaled_product" type="array">
+      <obj_property name="ElementShortName">w_A1_scaled_product[46:0]</obj_property>
+      <obj_property name="ObjectShortName">w_A1_scaled_product[46:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_A2_scaled_product" type="array">
+      <obj_property name="ElementShortName">w_A2_scaled_product[46:0]</obj_property>
+      <obj_property name="ObjectShortName">w_A2_scaled_product[46:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_A1_product" type="array">
+      <obj_property name="ElementShortName">w_A1_product[31:0]</obj_property>
+      <obj_property name="ObjectShortName">w_A1_product[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_tb/test_section/w_A2_product" type="array">
+      <obj_property name="ElementShortName">w_A2_product[31:0]</obj_property>
+      <obj_property name="ObjectShortName">w_A2_product[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+</wave_config>

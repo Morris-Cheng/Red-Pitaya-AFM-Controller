@@ -493,12 +493,12 @@ logic [DWE-1: 0] exp_p_alt,  exp_n_alt;
 logic [DWE-1: 0] exp_p_altr, exp_n_altr;
 logic [DWE-1: 0] exp_p_altd, exp_n_altd;
 
-logic data_output_enable;
-logic [15:0] fifo_decimation;
-logic [15:0] fifo_data_tube;
-logic [15:0] fifo_data_stack;
-logic fifo_empty_tube;
-logic fifo_empty_stack;
+//logic data_output_enable;
+//logic [15:0] fifo_decimation;
+//logic [15:0] fifo_data_tube;
+//logic [15:0] fifo_data_stack;
+//logic fifo_empty_tube;
+//logic fifo_empty_stack;
 
 red_pitaya_hk #(.DWE(DWE)) i_hk (
   // system signals
@@ -520,18 +520,20 @@ red_pitaya_hk #(.DWE(DWE)) i_hk (
   .exp_n_dat_o     (exp_n_out),
   .exp_n_dir_o     (exp_n_dir),
   .can_on_o        (can_on   ),
-  //  Output data enable
-  .data_output_enable_o(data_output_enable),
-  // FIFO decimation
-  .fifo_decimation_o(fifo_decimation),
-  // FIFO data input for tube
-  .fifo_data_tube_i(fifo_data_tube),
-  // FIFO data input for stack
-  .fifo_data_stack_i(fifo_data_stack),
-  // FIFO empty signal for tube
-  .fifo_empty_tube_i(fifo_empty_tube),
-  // FIFO empty signal for stack
-  .fifo_empty_stack_i(fifo_empty_stack),
+  
+//  //  Output data enable
+//  .data_output_enable_o(data_output_enable),
+//  // FIFO decimation
+//  .fifo_decimation_o(fifo_decimation),
+//  // FIFO data input for tube
+//  .fifo_data_tube_i(fifo_data_tube),
+//  // FIFO data input for stack
+//  .fifo_data_stack_i(fifo_data_stack),
+//  // FIFO empty signal for tube
+//  .fifo_empty_tube_i(fifo_empty_tube),
+//  // FIFO empty signal for stack
+//  .fifo_empty_stack_i(fifo_empty_stack),
+
    // System bus
   .sys_addr        (sys[0].addr ),
   .sys_wdata       (sys[0].wdata),
@@ -699,15 +701,15 @@ red_pitaya_asg i_asg (
 //  DSP for Tube and Stack
 ////////////////////////////////////////////////////////////////////////////////
 red_pitaya_dsp_tube tube_filter (
-    .clk_i(adc_clk),    //clock
-    .reset_i(adc_rstn), //reset signal
+    .clk_i(dac_clk_1x),    //clock
+    .reset_i(dac_rst), //reset signal
     .dsp_i(dsp_i_tube), //dsp input signal
     .dsp_o(dsp_o_tube)  //dsp output signal
 );
 
 red_pitaya_dsp_stack stack_filter (
-    .clk_i(adc_clk),   //clock
-    .reset_i(adc_rstn), //reset signal
+    .clk_i(dac_clk_1x),   //clock
+    .reset_i(dac_rst), //reset signal
     .dsp_i(dsp_i_tube), //dsp input signal  CHANGE: to dsp_i_stack in the future
     .dsp_o(dsp_o_stack)  //dsp output signal
 );
@@ -716,45 +718,45 @@ red_pitaya_dsp_stack stack_filter (
 //  Data register modules
 ////////////////////////////////////////////////////////////////////////////////
 
-logic sys_ren_d;
+//logic sys_ren_d;
 
-always @(posedge adc_clk) begin
-    if(adc_rstn) begin
-        sys_ren_d <= 0;
-    end
-    else begin
-        sys_ren_d <= sys[0].ren;
-    end
-end
+//always @(posedge adc_clk) begin
+//    if(adc_rstn) begin
+//        sys_ren_d <= 0;
+//    end
+//    else begin
+//        sys_ren_d <= sys[0].ren;
+//    end
+//end
 
-logic read_enable_rising_edge;
-logic tube_read_enable;
+//logic read_enable_rising_edge;
+//logic tube_read_enable;
 
-assign read_enable_rising_edge = sys[0].ren && !sys_ren_d;
-assign tube_read_enable = read_enable_rising_edge && sys[0].addr == 20'h01010;
+//assign read_enable_rising_edge = sys[0].ren && !sys_ren_d;
+//assign tube_read_enable = read_enable_rising_edge && sys[0].addr == 20'h01010;
 
-red_pitaya_data_register data_register_tube (
-    .clk_i(adc_clk),
-    .reset_i(adc_rstn),
-    .read_enable_i(tube_read_enable), // only reads when C++ script asks for data
-    .empty_o(fifo_empty_tube),
-    .decimation_i(fifo_decimation_o),
-    .data_i(dsp_o_tube),
-    .data_o(fifo_data_tube)
-);
+//red_pitaya_data_register data_register_tube (
+//    .clk_i(adc_clk),
+//    .reset_i(adc_rstn),
+//    .read_enable_i(tube_read_enable), // only reads when C++ script asks for data
+//    .empty_o(fifo_empty_tube),
+//    .decimation_i(fifo_decimation_o),
+//    .data_i(dsp_o_tube),
+//    .data_o(fifo_data_tube)
+//);
 
-logic stack_read_enable;
-assign stack_read_enable = read_enable_rising_edge && sys[0].addr == 20'h01014;
+//logic stack_read_enable;
+//assign stack_read_enable = read_enable_rising_edge && sys[0].addr == 20'h01014;
 
-red_pitaya_data_register data_register_stack (
-    .clk_i(adc_clk),
-    .reset_i(adc_rstn),
-    .read_enable_i(stack_read_enable),
-    .empty_o(fifo_empty_stack),
-    .decimation_i(fifo_decimation_o),
-    .data_i(dsp_o_stack),
-    .data_o(fifo_data_stack)
-);
+//red_pitaya_data_register data_register_stack (
+//    .clk_i(adc_clk),
+//    .reset_i(adc_rstn),
+//    .read_enable_i(stack_read_enable),
+//    .empty_o(fifo_empty_stack),
+//    .decimation_i(fifo_decimation_o),
+//    .data_i(dsp_o_stack),
+//    .data_o(fifo_data_stack)
+//);
 
 ////////////////////////////////////////////////////////////////////////////////
 //  MIMO PID controller

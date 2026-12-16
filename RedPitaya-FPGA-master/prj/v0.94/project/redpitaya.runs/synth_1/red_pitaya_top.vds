@@ -2,8 +2,8 @@
 # Vivado v2020.1 (64-bit)
 # SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
 # IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
-# Start of session at: Mon Jul 27 18:49:26 2026
-# Process ID: 17456
+# Start of session at: Tue Dec 15 13:34:37 2026
+# Process ID: 23856
 # Current directory: C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1
 # Command line: vivado.exe -log red_pitaya_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source red_pitaya_top.tcl
 # Log file: C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/red_pitaya_top.vds
@@ -25,12 +25,12 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010
 INFO: [Device 21-403] Loading part xc7z010clg400-1
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 9472
+INFO: [Synth 8-7075] Helper process launched with PID 14600
 WARNING: [Synth 8-6901] identifier 'init_run' is used before its declaration [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_asg_ch.sv:153]
 WARNING: [Synth 8-6901] identifier 'do_read_end' is used before its declaration [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_asg_ch.sv:153]
 WARNING: [Synth 8-6901] identifier 'do_read' is used before its declaration [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_asg_ch.sv:177]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1002.973 ; gain = 0.000
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1012.691 ; gain = 0.000
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_top' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
 	Parameter GITH bound to: 160'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
@@ -247,21 +247,21 @@ INFO: [Synth 8-6157] synthesizing module 'axi4_slave' [C:/RedPitaya-FPGA-master/
 	Parameter SW bound to: 32'b00000000000000000000000000000100 
 INFO: [Synth 8-6155] done synthesizing module 'axi4_slave' (6#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/axi4_slave.sv:49]
 INFO: [Synth 8-6157] synthesizing module 'system' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:13]
-INFO: [Synth 8-6157] synthesizing module 'system_axi_protocol_converter_0_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_axi_protocol_converter_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_axi_protocol_converter_0_0' (7#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_axi_protocol_converter_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_protocol_converter_0_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_axi_protocol_converter_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_protocol_converter_0_0' (7#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_axi_protocol_converter_0_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'system_axi_protocol_converter_0_0' is unconnected for instance 'axi_protocol_converter_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1112]
 WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'system_axi_protocol_converter_0_0' is unconnected for instance 'axi_protocol_converter_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1112]
 WARNING: [Synth 8-7023] instance 'axi_protocol_converter_0' of module 'system_axi_protocol_converter_0_0' has 59 connections declared, but only 57 given [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1112]
-INFO: [Synth 8-6157] synthesizing module 'system_axi_register_slice_0_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_axi_register_slice_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_axi_register_slice_0_0' (8#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_axi_register_slice_0_0_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'system_proc_sys_reset_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_proc_sys_reset_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_proc_sys_reset_0' (9#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_proc_sys_reset_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_axi_register_slice_0_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_axi_register_slice_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_axi_register_slice_0_0' (8#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_axi_register_slice_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_proc_sys_reset_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_proc_sys_reset_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_proc_sys_reset_0' (9#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_proc_sys_reset_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'mb_reset' of module 'system_proc_sys_reset_0' is unconnected for instance 'proc_sys_reset' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1249]
 WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'system_proc_sys_reset_0' is unconnected for instance 'proc_sys_reset' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1249]
 WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'system_proc_sys_reset_0' is unconnected for instance 'proc_sys_reset' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1249]
 WARNING: [Synth 8-7023] instance 'proc_sys_reset' of module 'system_proc_sys_reset_0' has 10 connections declared, but only 7 given [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1249]
-INFO: [Synth 8-6157] synthesizing module 'system_processing_system7_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_processing_system7_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'system_processing_system7_0' (10#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_processing_system7_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'system_processing_system7_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_processing_system7_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'system_processing_system7_0' (10#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_processing_system7_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'TTC0_WAVE0_OUT' of module 'system_processing_system7_0' is unconnected for instance 'processing_system7' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1257]
 WARNING: [Synth 8-7071] port 'TTC0_WAVE1_OUT' of module 'system_processing_system7_0' is unconnected for instance 'processing_system7' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1257]
 WARNING: [Synth 8-7071] port 'TTC0_WAVE2_OUT' of module 'system_processing_system7_0' is unconnected for instance 'processing_system7' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1257]
@@ -295,8 +295,8 @@ WARNING: [Synth 8-7071] port 'S_AXI_HP3_WCOUNT' of module 'system_processing_sys
 WARNING: [Synth 8-7071] port 'S_AXI_HP3_RACOUNT' of module 'system_processing_system7_0' is unconnected for instance 'processing_system7' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1257]
 WARNING: [Synth 8-7071] port 'S_AXI_HP3_WACOUNT' of module 'system_processing_system7_0' is unconnected for instance 'processing_system7' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1257]
 WARNING: [Synth 8-7023] instance 'processing_system7' of module 'system_processing_system7_0' has 354 connections declared, but only 322 given [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1257]
-INFO: [Synth 8-6157] synthesizing module 'system_xadc_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_xadc_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'system_xadc_0' (11#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/system_xadc_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'system_xadc_0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_xadc_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'system_xadc_0' (11#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/system_xadc_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'channel_out' of module 'system_xadc_0' is unconnected for instance 'xadc' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1580]
 WARNING: [Synth 8-7071] port 'busy_out' of module 'system_xadc_0' is unconnected for instance 'xadc' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1580]
 WARNING: [Synth 8-7071] port 'eoc_out' of module 'system_xadc_0' is unconnected for instance 'xadc' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/synth/system.v:1580]
@@ -463,13 +463,11 @@ INFO: [Synth 8-6157] synthesizing module 'freq_meter' [C:/RedPitaya-FPGA-master/
 	Parameter GCS bound to: 3 - type: integer 
 INFO: [Synth 8-6155] done synthesizing module 'freq_meter' (22#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/freq_meter.sv:27]
 INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_hk' (23#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_hk.v:29]
-WARNING: [Synth 8-689] width (16) of port connection 'fifo_data_tube_i' does not match port width (14) of module 'red_pitaya_hk' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:528]
-WARNING: [Synth 8-689] width (16) of port connection 'fifo_data_stack_i' does not match port width (14) of module 'red_pitaya_hk' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:530]
 WARNING: [Synth 8-7071] port 'diag_i' of module 'red_pitaya_hk' is unconnected for instance 'i_hk' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:503]
-WARNING: [Synth 8-7023] instance 'i_hk' of module 'red_pitaya_hk' has 28 connections declared, but only 27 given [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:503]
-WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:557]
-WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:560]
-WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:563]
+WARNING: [Synth 8-7023] instance 'i_hk' of module 'red_pitaya_hk' has 22 connections declared, but only 21 given [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:503]
+WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:559]
+WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:562]
+WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:565]
 INFO: [Synth 8-6157] synthesizing module 'IOBUF' [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:36238]
 	Parameter DRIVE bound to: 12 - type: integer 
 	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
@@ -563,9 +561,9 @@ INFO: [Synth 8-6157] synthesizing module 'rp_scope_cfg' [C:/RedPitaya-FPGA-maste
 	Parameter RSZ bound to: 14 - type: integer 
 INFO: [Synth 8-6155] done synthesizing module 'rp_scope_cfg' (38#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/rp_scope_cfg.v:21]
 INFO: [Synth 8-6155] done synthesizing module 'rp_scope_com' (39#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/rp_scope_com.v:56]
-WARNING: [Synth 8-7071] port 'axi_clk_o' of module 'rp_scope_com' is unconnected for instance 'i_scope' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:603]
-WARNING: [Synth 8-7071] port 'axi_rstn_o' of module 'rp_scope_com' is unconnected for instance 'i_scope' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:603]
-WARNING: [Synth 8-7023] instance 'i_scope' of module 'rp_scope_com' has 33 connections declared, but only 31 given [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:603]
+WARNING: [Synth 8-7071] port 'axi_clk_o' of module 'rp_scope_com' is unconnected for instance 'i_scope' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:605]
+WARNING: [Synth 8-7071] port 'axi_rstn_o' of module 'rp_scope_com' is unconnected for instance 'i_scope' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:605]
+WARNING: [Synth 8-7023] instance 'i_scope' of module 'rp_scope_com' has 33 connections declared, but only 31 given [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:605]
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_asg' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_asg.sv:51]
 	Parameter RSZ bound to: 14 - type: integer 
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_asg_ch' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_asg_ch.sv:37]
@@ -589,10 +587,10 @@ INFO: [Synth 8-6157] synthesizing module 'rp_asg_axi' [C:/RedPitaya-FPGA-master/
 	Parameter FIFO_RESERVE bound to: 240 - type: integer 
 	Parameter AXI_BURST_BYTES bound to: 128 - type: integer 
 	Parameter NUM_SAMPS bound to: 4 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/sync_fifo_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (41#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/sync_fifo_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'asg_dat_fifo' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/asg_dat_fifo_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'asg_dat_fifo' (42#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/asg_dat_fifo_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/sync_fifo_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (41#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/sync_fifo_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'asg_dat_fifo' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/asg_dat_fifo_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'asg_dat_fifo' (42#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-23856-LAPTOP-DSFFK1DP/realtime/asg_dat_fifo_stub.v:6]
 INFO: [Synth 8-6157] synthesizing module 'axi_rd_burst' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/axi_rd_burst.sv:11]
 	Parameter DW bound to: 64 - type: integer 
 	Parameter DWB bound to: 8 - type: integer 
@@ -632,28 +630,52 @@ INFO: [Synth 8-6155] done synthesizing module 'rp_asg_axi__parameterized0' (45#1
 INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_asg_ch__parameterized0' (45#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_asg_ch.sv:37]
 INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_asg' (46#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_asg.sv:51]
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_dsp_tube' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:23]
-	Parameter DSP_OUTPUT_WIDTH bound to: 14 - type: integer 
-	Parameter DSP_O_MAX bound to: 24'sb000000000001111111111111 
-	Parameter DSP_O_MIN bound to: 24'sb111111111110000000000000 
 INFO: [Synth 8-6157] synthesizing module 'biquad_section' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v:23]
-	Parameter B0 bound to: 32'sb00000000000000001000000000000000 
-	Parameter B1 bound to: 32'sb00000000000000010000000000000000 
-	Parameter B2 bound to: 32'sb00000000000000001000000000000000 
-	Parameter A1 bound to: 32'sb11111111111111110000000000010111 
-	Parameter A2 bound to: 32'sb00000000000000000111111111101001 
-	Parameter shift bound to: 32'sb00000000000000000000000000001111 
-INFO: [Synth 8-6155] done synthesizing module 'biquad_section' (47#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v:23]
-INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_dsp_tube' (48#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:23]
+	Parameter B_coefficient_size bound to: 7'sb0000111 
+	Parameter B0 bound to: 7'sb0000000 
+	Parameter B1 bound to: 7'sb0101010 
+	Parameter B2 bound to: 7'sb0101010 
+	Parameter B_product_register_size bound to: 7'sb0010101 
+	Parameter A_coefficient_size bound to: 7'sb0010001 
+	Parameter A1 bound to: 17'sb10000100101010000 
+	Parameter A2 bound to: 17'sb00111011100000011 
+	Parameter A_product_register_size bound to: 7'sb0101111 
+	Parameter u_register_size bound to: 7'sb0011110 
+	Parameter scale bound to: 7'sb0001111 
+INFO: [Synth 8-6157] synthesizing module 'A_multiplier' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/A_multiplier.v:23]
+	Parameter high_register_size bound to: 7'b0001101 
+	Parameter low_register_size bound to: 7'b0010001 
+	Parameter multiplier_size bound to: 7'b0010001 
+	Parameter product_register_size bound to: 7'b0101111 
+INFO: [Synth 8-6155] done synthesizing module 'A_multiplier' (47#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/A_multiplier.v:23]
+INFO: [Synth 8-6157] synthesizing module 'saturation' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:23]
+WARNING: [Synth 8-4447] negative replication count -1 - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:32]
+WARNING: [Synth 8-4447] negative replication count -1 - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:32]
+	Parameter input_length bound to: 7'b0100000 
+	Parameter output_length bound to: 7'b0100000 
+	Parameter MAX_INPUT bound to: 32'sb01111111111111111111111111111111 
+	Parameter MIN_INPUT bound to: 32'sb10000000000000000000000000000000 
+	Parameter MAX_OUTPUT bound to: 32'sb01111111111111111111111111111111 
+	Parameter MIN_OUTPUT bound to: 32'sb10000000000000000000000000000000 
+WARNING: [Synth 8-4447] negative replication count -1 - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:32]
+WARNING: [Synth 8-4447] negative replication count -1 - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'saturation' (48#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:23]
+WARNING: [Synth 8-689] width (47) of port connection 'w_input_value' does not match port width (32) of module 'saturation' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v:137]
+WARNING: [Synth 8-689] width (47) of port connection 'w_input_value' does not match port width (32) of module 'saturation' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v:145]
+INFO: [Synth 8-6157] synthesizing module 'saturation__parameterized0' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:23]
+WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:32]
+	Parameter input_length bound to: 7'b0001111 
+	Parameter output_length bound to: 7'b0001110 
+	Parameter MAX_INPUT bound to: 15'sb001111111111111 
+	Parameter MIN_INPUT bound to: 15'sb110000000000000 
+	Parameter MAX_OUTPUT bound to: 14'sb01111111111111 
+	Parameter MIN_OUTPUT bound to: 14'sb10000000000000 
+WARNING: [Synth 8-693] zero replication count - replication ignored [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'saturation__parameterized0' (48#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'biquad_section' (49#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_dsp_tube' (50#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:23]
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_dsp_stack' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_stack.v:23]
-INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_dsp_stack' (49#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_stack.v:23]
-INFO: [Synth 8-6157] synthesizing module 'signal_add' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/signal_add.v:1]
-INFO: [Synth 8-6155] done synthesizing module 'signal_add' (50#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/signal_add.v:1]
-INFO: [Synth 8-6157] synthesizing module 'red_pitaya_data_register' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_data_register.v:23]
-INFO: [Synth 8-6157] synthesizing module 'fifo_generator_tube' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/fifo_generator_tube_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'fifo_generator_tube' (51#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/.Xil/Vivado-17456-LAPTOP-DSFFK1DP/realtime/fifo_generator_tube_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_data_register' (52#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_data_register.v:23]
-WARNING: [Synth 8-689] width (16) of port connection 'data_o' does not match port width (14) of module 'red_pitaya_data_register' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:758]
-WARNING: [Synth 8-689] width (16) of port connection 'data_o' does not match port width (14) of module 'red_pitaya_data_register' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:771]
+INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_dsp_stack' (51#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_stack.v:23]
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_pid' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_pid.v:52]
 	Parameter PSR bound to: 12 - type: integer 
 	Parameter ISR bound to: 18 - type: integer 
@@ -662,8 +684,8 @@ INFO: [Synth 8-6157] synthesizing module 'red_pitaya_pid_block' [C:/RedPitaya-FP
 	Parameter PSR bound to: 12 - type: integer 
 	Parameter ISR bound to: 18 - type: integer 
 	Parameter DSR bound to: 10 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_pid_block' (53#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_pid_block.v:49]
-INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_pid' (54#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_pid.v:52]
+INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_pid_block' (52#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_pid_block.v:49]
+INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_pid' (53#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_pid.v:52]
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_daisy' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy.v:57]
 	Parameter IO_STD bound to: DIFF_HSTL_I_18 - type: string 
 	Parameter N_DATS bound to: 1 - type: integer 
@@ -671,7 +693,7 @@ INFO: [Synth 8-6157] synthesizing module 'OBUFDS' [C:/Vivado/2020.1/scripts/rt/d
 	Parameter CAPACITANCE bound to: DONT_CARE - type: string 
 	Parameter IOSTANDARD bound to: DIFF_HSTL_I_18 - type: string 
 	Parameter SLEW bound to: FAST - type: string 
-INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (55#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:46328]
+INFO: [Synth 8-6155] done synthesizing module 'OBUFDS' (54#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:46328]
 INFO: [Synth 8-6157] synthesizing module 'IBUFDS__parameterized0' [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:32992]
 	Parameter CAPACITANCE bound to: DONT_CARE - type: string 
 	Parameter DIFF_TERM bound to: FALSE - type: string 
@@ -680,10 +702,10 @@ INFO: [Synth 8-6157] synthesizing module 'IBUFDS__parameterized0' [C:/Vivado/202
 	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
 	Parameter IFD_DELAY_VALUE bound to: AUTO - type: string 
 	Parameter IOSTANDARD bound to: DIFF_HSTL_I_18 - type: string 
-INFO: [Synth 8-6155] done synthesizing module 'IBUFDS__parameterized0' (55#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:32992]
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS__parameterized0' (54#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:32992]
 INFO: [Synth 8-6157] synthesizing module 'red_pitaya_daisy_test' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy_test.v:46]
 INFO: [Common 17-14] Message 'Synth 8-6157' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
-INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_daisy_test' (56#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy_test.v:46]
+INFO: [Synth 8-6155] done synthesizing module 'red_pitaya_daisy_test' (55#1) [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy_test.v:46]
 INFO: [Synth 8-155] case statement is not full and has no default [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy.v:332]
 	Parameter N_DATS bound to: 1 - type: integer 
 	Parameter DATA_RATE_OQ bound to: DDR - type: string 
@@ -711,14 +733,14 @@ INFO: [Synth 8-155] case statement is not full and has no default [C:/RedPitaya-
 	Parameter TBYTE_CTL bound to: FALSE - type: string 
 	Parameter TBYTE_SRC bound to: FALSE - type: string 
 	Parameter TRISTATE_WIDTH bound to: 1 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2' (57#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:50391]
+INFO: [Synth 8-6155] done synthesizing module 'OSERDESE2' (56#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:50391]
 	Parameter DDR_CLK_EDGE bound to: SAME_EDGE - type: string 
 	Parameter INIT bound to: 1'b1 
 	Parameter IS_C_INVERTED bound to: 1'b0 
 	Parameter IS_D1_INVERTED bound to: 1'b0 
 	Parameter IS_D2_INVERTED bound to: 1'b0 
 	Parameter SRTYPE bound to: ASYNC - type: string 
-INFO: [Synth 8-6155] done synthesizing module 'ODDR__parameterized0' (57#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:49784]
+INFO: [Synth 8-6155] done synthesizing module 'ODDR__parameterized0' (56#1) [C:/Vivado/2020.1/scripts/rt/data/unisim_comp.v:49784]
 INFO: [Common 17-14] Message 'Synth 8-6155' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 	Parameter N_DATS bound to: 1 - type: integer 
 	Parameter DATA_RATE bound to: DDR - type: string 
@@ -749,18 +771,18 @@ INFO: [Common 17-14] Message 'Synth 8-6155' appears 100 times and further instan
 	Parameter SIM_DEVICE bound to: 7SERIES - type: string 
 WARNING: [Synth 8-689] width (64) of port connection 'par_dat_o' does not match port width (16) of module 'red_pitaya_daisy_rx' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy.v:228]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1002.973 ; gain = 0.000
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1012.691 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1002.973 ; gain = 0.000
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1012.691 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1002.973 ; gain = 0.000
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1012.691 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.321 . Memory (MB): peak = 1002.973 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.225 . Memory (MB): peak = 1012.691 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 45 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -789,10 +811,6 @@ WARNING: [Vivado 12-584] No ports matched ''. [c:/RedPitaya-FPGA-master/RedPitay
 Finished Parsing XDC File [c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/ip/system_processing_system7_0/system_processing_system7_0/system_processing_system7_0_in_context.xdc] for cell 'ps/system_i/processing_system7'
 Parsing XDC File [c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/ip/system_xadc_0/system_xadc_0/system_xadc_0_in_context.xdc] for cell 'ps/system_i/xadc'
 Finished Parsing XDC File [c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/ip/system_xadc_0/system_xadc_0/system_xadc_0_in_context.xdc] for cell 'ps/system_i/xadc'
-Parsing XDC File [c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/fifo_generator_tube/fifo_generator_tube/fifo_generator_tube_in_context.xdc] for cell 'data_register_tube/fifo'
-Finished Parsing XDC File [c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/fifo_generator_tube/fifo_generator_tube/fifo_generator_tube_in_context.xdc] for cell 'data_register_tube/fifo'
-Parsing XDC File [c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/fifo_generator_tube/fifo_generator_tube/fifo_generator_tube_in_context.xdc] for cell 'data_register_stack/fifo'
-Finished Parsing XDC File [c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/fifo_generator_tube/fifo_generator_tube/fifo_generator_tube_in_context.xdc] for cell 'data_register_stack/fifo'
 Parsing XDC File [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/constrs_1/imports/RedPitaya-FPGA-master/sdc/red_pitaya.xdc]
 WARNING: [Vivado 12-584] No ports matched 'dac_clk_1x'. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/constrs_1/imports/RedPitaya-FPGA-master/sdc/red_pitaya.xdc:206]
 WARNING: [Vivado 12-584] No ports matched 'dac_clk_2x'. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/constrs_1/imports/RedPitaya-FPGA-master/sdc/red_pitaya.xdc:207]
@@ -850,29 +868,27 @@ Parsing XDC File [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/proje
 Finished Parsing XDC File [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1134.383 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1135.016 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 18 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 16 instances
   OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 2 instances
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.142 . Memory (MB): peak = 1134.383 ; gain = 0.000
-WARNING: [Timing 38-316] Clock period '10.000' specified during out-of-context synthesis of instance 'data_register_stack/fifo' at clock pin 'clk' is different from the actual clock period '8.000', this can lead to different synthesis results.
-WARNING: [Timing 38-316] Clock period '10.000' specified during out-of-context synthesis of instance 'data_register_tube/fifo' at clock pin 'clk' is different from the actual clock period '8.000', this can lead to different synthesis results.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.095 . Memory (MB): peak = 1135.016 ; gain = 0.000
 WARNING: [Timing 38-316] Clock period '10.000' specified during out-of-context synthesis of instance 'i_asg/chA/inst_axi_dac/inst_asg_dat_fifo' at clock pin 'rd_clk' is different from the actual clock period '8.000', this can lead to different synthesis results.
 WARNING: [Timing 38-316] Clock period '10.000' specified during out-of-context synthesis of instance 'i_asg/chA/inst_axi_dac/inst_sync_fifo' at clock pin 'rd_clk' is different from the actual clock period '4.000', this can lead to different synthesis results.
 WARNING: [Timing 38-316] Clock period '10.000' specified during out-of-context synthesis of instance 'i_asg/chB/inst_axi_dac/inst_asg_dat_fifo' at clock pin 'rd_clk' is different from the actual clock period '8.000', this can lead to different synthesis results.
 WARNING: [Timing 38-316] Clock period '10.000' specified during out-of-context synthesis of instance 'i_asg/chB/inst_axi_dac/inst_sync_fifo' at clock pin 'rd_clk' is different from the actual clock period '4.000', this can lead to different synthesis results.
 WARNING: [Timing 38-316] Clock period '10.000' specified during out-of-context synthesis of instance 'ps/system_i/xadc' at clock pin 's_axi_aclk' is different from the actual clock period '5.000', this can lead to different synthesis results.
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1134.383 ; gain = 131.410
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1135.016 ; gain = 122.324
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z010clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1134.383 ; gain = 131.410
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1135.016 ; gain = 122.324
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -1148,22 +1164,19 @@ Applied set_property DONT_TOUCH = true for ps/system_i/axi_register_slice_0. (co
 Applied set_property DONT_TOUCH = true for ps/system_i/processing_system7. (constraint file  auto generated constraint, line ).
 Applied set_property DONT_TOUCH = true for ps/system_i/xadc. (constraint file  auto generated constraint, line ).
 Applied set_property DONT_TOUCH = true for ps/system_i/xlconstant. (constraint file  auto generated constraint, line ).
-Applied set_property DONT_TOUCH = true for data_register_tube/fifo. (constraint file  auto generated constraint, line ).
-Applied set_property DONT_TOUCH = true for data_register_stack/fifo. (constraint file  auto generated constraint, line ).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:27 . Memory (MB): peak = 1134.383 ; gain = 131.410
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1135.016 ; gain = 122.324
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-327] inferring latch for variable 'genblk4[0].txp_dv_reg' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy.v:333]
 WARNING: [Synth 8-327] inferring latch for variable 'genblk4[0].txp_dat_reg' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy.v:333]
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1134.383 ; gain = 131.410
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1135.016 ; gain = 122.324
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   6 Input   64 Bit       Adders := 1     
 	   2 Input   63 Bit       Adders := 2     
 	   3 Input   63 Bit       Adders := 2     
 	   2 Input   35 Bit       Adders := 2     
@@ -1171,14 +1184,14 @@ Detailed RTL Component Info :
 	   3 Input   33 Bit       Adders := 6     
 	   2 Input   33 Bit       Adders := 4     
 	   4 Input   33 Bit       Adders := 2     
-	   2 Input   32 Bit       Adders := 12    
+	   2 Input   32 Bit       Adders := 10    
 	   3 Input   20 Bit       Adders := 4     
 	   3 Input   19 Bit       Adders := 4     
 	   2 Input   17 Bit       Adders := 4     
 	   2 Input   16 Bit       Adders := 8     
 	   2 Input   15 Bit       Adders := 6     
 	   3 Input   14 Bit       Adders := 2     
-	   2 Input   14 Bit       Adders := 4     
+	   2 Input   14 Bit       Adders := 2     
 	   2 Input    9 Bit       Adders := 9     
 	   3 Input    9 Bit       Adders := 4     
 	   2 Input    8 Bit       Adders := 8     
@@ -1208,20 +1221,21 @@ Detailed RTL Component Info :
 	               56 Bit    Registers := 3     
 	               54 Bit    Registers := 4     
 	               48 Bit    Registers := 2     
+	               35 Bit    Registers := 2     
 	               34 Bit    Registers := 2     
 	               33 Bit    Registers := 4     
 	               32 Bit    Registers := 115   
 	               31 Bit    Registers := 4     
-	               30 Bit    Registers := 4     
-	               24 Bit    Registers := 4     
+	               30 Bit    Registers := 5     
 	               23 Bit    Registers := 4     
+	               21 Bit    Registers := 1     
 	               20 Bit    Registers := 6     
 	               19 Bit    Registers := 8     
 	               18 Bit    Registers := 4     
 	               17 Bit    Registers := 16    
-	               16 Bit    Registers := 25    
-	               15 Bit    Registers := 14    
-	               14 Bit    Registers := 96    
+	               16 Bit    Registers := 24    
+	               15 Bit    Registers := 15    
+	               14 Bit    Registers := 97    
 	               12 Bit    Registers := 3     
 	                9 Bit    Registers := 3     
 	                8 Bit    Registers := 29    
@@ -1231,7 +1245,7 @@ Detailed RTL Component Info :
 	                4 Bit    Registers := 85    
 	                3 Bit    Registers := 32    
 	                2 Bit    Registers := 68    
-	                1 Bit    Registers := 355   
+	                1 Bit    Registers := 351   
 +---Multipliers : 
 	              17x30  Multipliers := 2     
 +---RAMs : 
@@ -1251,7 +1265,7 @@ Detailed RTL Component Info :
 	   4 Input   32 Bit        Muxes := 4     
 	  18 Input   32 Bit        Muxes := 1     
 	  46 Input   32 Bit        Muxes := 1     
-	  23 Input   32 Bit        Muxes := 1     
+	  17 Input   32 Bit        Muxes := 1     
 	   5 Input   32 Bit        Muxes := 1     
 	   2 Input   31 Bit        Muxes := 2     
 	   2 Input   19 Bit        Muxes := 4     
@@ -1261,7 +1275,7 @@ Detailed RTL Component Info :
 	   2 Input   16 Bit        Muxes := 19    
 	   4 Input   16 Bit        Muxes := 2     
 	   2 Input   15 Bit        Muxes := 4     
-	   2 Input   14 Bit        Muxes := 50    
+	   2 Input   14 Bit        Muxes := 49    
 	   6 Input   14 Bit        Muxes := 2     
 	   4 Input   14 Bit        Muxes := 2     
 	   5 Input   14 Bit        Muxes := 2     
@@ -1270,13 +1284,14 @@ Detailed RTL Component Info :
 	   3 Input    6 Bit        Muxes := 2     
 	   4 Input    6 Bit        Muxes := 1     
 	   2 Input    6 Bit        Muxes := 4     
+	  17 Input    5 Bit        Muxes := 1     
 	   2 Input    4 Bit        Muxes := 29    
 	   4 Input    4 Bit        Muxes := 1     
 	   7 Input    3 Bit        Muxes := 2     
 	   2 Input    3 Bit        Muxes := 2     
 	   3 Input    2 Bit        Muxes := 2     
 	   2 Input    2 Bit        Muxes := 25    
-	   2 Input    1 Bit        Muxes := 302   
+	   2 Input    1 Bit        Muxes := 300   
 	  49 Input    1 Bit        Muxes := 1     
 	   7 Input    1 Bit        Muxes := 3     
 	   3 Input    1 Bit        Muxes := 2     
@@ -1354,15 +1369,35 @@ DSP Report: Generating DSP kk_mult_reg, operation Mode is: (A*B2)'.
 DSP Report: register r4_reg_reg is absorbed into DSP kk_mult_reg.
 DSP Report: register kk_mult_reg is absorbed into DSP kk_mult_reg.
 DSP Report: operator kk_mult0 is absorbed into DSP kk_mult_reg.
-DSP Report: Generating DSP stage1/A1_product_reg, operation Mode is: (A2*(B:0x30017))'.
-DSP Report: register stage1/y_d1_reg is absorbed into DSP stage1/A1_product_reg.
-DSP Report: register stage1/A1_product_reg is absorbed into DSP stage1/A1_product_reg.
-DSP Report: operator stage1/A1_product0 is absorbed into DSP stage1/A1_product_reg.
-DSP Report: Generating DSP stage1/A2_product_reg, operation Mode is: (A''*(B:0x7fe9))'.
-DSP Report: register stage1/y_d1_reg is absorbed into DSP stage1/A2_product_reg.
-DSP Report: register stage1/y_d2_reg is absorbed into DSP stage1/A2_product_reg.
-DSP Report: register stage1/A2_product_reg is absorbed into DSP stage1/A2_product_reg.
-DSP Report: operator stage1/A2_product0 is absorbed into DSP stage1/A2_product_reg.
+DSP Report: Generating DSP test_section/r_B1_product_reg, operation Mode is: (A2*(B:0x2a))'.
+DSP Report: register test_section/r_x_z1_reg is absorbed into DSP test_section/r_B1_product_reg.
+DSP Report: register test_section/r_B1_product_reg is absorbed into DSP test_section/r_B1_product_reg.
+DSP Report: operator test_section/r_B1_product0 is absorbed into DSP test_section/r_B1_product_reg.
+DSP Report: Generating DSP test_section/w_u_z0, operation Mode is: PCIN+(A''*(B:0x2a))'.
+DSP Report: register test_section/r_x_z1_reg is absorbed into DSP test_section/w_u_z0.
+DSP Report: register test_section/r_x_z2_reg is absorbed into DSP test_section/w_u_z0.
+DSP Report: register test_section/r_B2_product_reg is absorbed into DSP test_section/w_u_z0.
+DSP Report: operator test_section/r_B2_product0 is absorbed into DSP test_section/w_u_z0.
+DSP Report: operator test_section/w_u_z0 is absorbed into DSP test_section/w_u_z0.
+DSP Report: Generating DSP test_section/A2_multiplier/r_high_section_product_reg, operation Mode is: ((A:0x7703)*B2)'.
+DSP Report: register test_section/r_u_z2_reg is absorbed into DSP test_section/A2_multiplier/r_high_section_product_reg.
+DSP Report: register test_section/A2_multiplier/r_high_section_product_reg is absorbed into DSP test_section/A2_multiplier/r_high_section_product_reg.
+DSP Report: operator test_section/A2_multiplier/r_high_section_product0 is absorbed into DSP test_section/A2_multiplier/r_high_section_product_reg.
+DSP Report: Generating DSP test_section/A2_multiplier/w_product, operation Mode is: C+(A2*(B:0x7703))'.
+DSP Report: register test_section/A2_multiplier/w_product is absorbed into DSP test_section/A2_multiplier/w_product.
+DSP Report: register test_section/A2_multiplier/r_low_section_product_reg is absorbed into DSP test_section/A2_multiplier/w_product.
+DSP Report: operator test_section/A2_multiplier/r_low_section_product0 is absorbed into DSP test_section/A2_multiplier/w_product.
+DSP Report: operator test_section/A2_multiplier/w_product is absorbed into DSP test_section/A2_multiplier/w_product.
+DSP Report: Generating DSP test_section/w_u_z0, operation Mode is: PCIN+A:B+(C:0x0)'.
+DSP Report: register test_section/r_B0_product_reg is absorbed into DSP test_section/w_u_z0.
+DSP Report: operator test_section/w_u_z0 is absorbed into DSP test_section/w_u_z0.
+DSP Report: Generating DSP test_section/A1_multiplier/r_high_section_product_reg, operation Mode is: ((A:0x3fff0950)*B)'.
+DSP Report: register test_section/A1_multiplier/r_high_section_product_reg is absorbed into DSP test_section/A1_multiplier/r_high_section_product_reg.
+DSP Report: operator test_section/A1_multiplier/r_high_section_product0 is absorbed into DSP test_section/A1_multiplier/r_high_section_product_reg.
+DSP Report: Generating DSP test_section/A1_multiplier/w_product, operation Mode is: C+(A*(B:0x30950))'.
+DSP Report: register test_section/A1_multiplier/r_low_section_product_reg is absorbed into DSP test_section/A1_multiplier/w_product.
+DSP Report: operator test_section/A1_multiplier/r_low_section_product0 is absorbed into DSP test_section/A1_multiplier/w_product.
+DSP Report: operator test_section/A1_multiplier/w_product is absorbed into DSP test_section/A1_multiplier/w_product.
 DSP Report: Generating DSP int_sum, operation Mode is: C'+((D-A)*B)'.
 DSP Report: register int_reg_reg is absorbed into DSP int_sum.
 DSP Report: register ki_mult_reg is absorbed into DSP int_sum.
@@ -1434,7 +1469,7 @@ DSP Report: operator dac_mult0 is absorbed into DSP dac_mult_reg.
 INFO: [Synth 8-5784] Optimized -3 bits of RAM "i_wr0/fifo_reg" due to constant propagation. Old ram width 72 bits, new ram width 75 bits.
 INFO: [Synth 8-5784] Optimized -3 bits of RAM "i_wr0/fifo_reg" due to constant propagation. Old ram width 72 bits, new ram width 75 bits.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:46 ; elapsed = 00:03:02 . Memory (MB): peak = 1134.383 ; gain = 131.410
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:57 ; elapsed = 00:00:59 . Memory (MB): peak = 1135.016 ; gain = 122.324
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -1469,40 +1504,45 @@ Distributed RAM: Preliminary Mapping	Report (see note below)
 Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
 
 DSP: Preliminary Mapping	Report (see note below)
-+---------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
-|Module Name          | DSP Mapping       | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
-+---------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
-|rp_scope_calib       | A*B''             | 18     | 17     | -      | -      | 48     | 0    | 2    | -    | -    | -     | 0    | 0    | 
-|rp_scope_calib       | (PCIN>>17)+A''*B  | 17     | 13     | -      | -      | 48     | 2    | 0    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | A*B2              | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | A*B               | 25     | 14     | -      | -      | 39     | 0    | 0    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | C'-A2*B           | 23     | 18     | 48     | -      | 48     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
-|osc_filter           | PCIN+A2:B2        | 30     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | (A*B2)'           | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 1    | 0    | 
-|rp_scope_calib       | A*B''             | 18     | 17     | -      | -      | 48     | 0    | 2    | -    | -    | -     | 0    | 0    | 
-|rp_scope_calib       | (PCIN>>17)+A''*B  | 17     | 13     | -      | -      | 48     | 2    | 0    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | A*B2              | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | A*B               | 25     | 14     | -      | -      | 39     | 0    | 0    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | C'-A2*B           | 23     | 18     | 48     | -      | 48     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
-|osc_filter           | PCIN+A2:B2        | 30     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
-|osc_filter           | (A*B2)'           | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 1    | 0    | 
-|biquad_section       | (A2*(B:0x30017))' | 24     | 17     | -      | -      | 41     | 1    | 0    | -    | -    | -     | 1    | 0    | 
-|biquad_section       | (A''*(B:0x7fe9))' | 24     | 16     | -      | -      | 40     | 2    | 0    | -    | -    | -     | 1    | 0    | 
-|red_pitaya_pid_block | C'+((D-A)*B)'     | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_pid_block | C'+((D-A)*B)'     | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_pid_block | C'+((D-A)*B)'     | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_pid_block | C'+((D-A)*B)'     | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_pid_block | (D-A)*B           | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
-|red_pitaya_asg_ch    | (A*B2)'           | 15     | 14     | -      | -      | 29     | 0    | 1    | -    | -    | -     | 1    | 0    | 
-|red_pitaya_asg_ch    | (A*B2)'           | 15     | 14     | -      | -      | 29     | 0    | 1    | -    | -    | -     | 1    | 0    | 
-+---------------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
++---------------------+----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name          | DSP Mapping          | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------------+----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|rp_scope_calib       | A*B''                | 18     | 17     | -      | -      | 48     | 0    | 2    | -    | -    | -     | 0    | 0    | 
+|rp_scope_calib       | (PCIN>>17)+A''*B     | 17     | 13     | -      | -      | 48     | 2    | 0    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | A*B2                 | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | A*B                  | 25     | 14     | -      | -      | 39     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | C'-A2*B              | 23     | 18     | 48     | -      | 48     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
+|osc_filter           | PCIN+A2:B2           | 30     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | (A*B2)'              | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|rp_scope_calib       | A*B''                | 18     | 17     | -      | -      | 48     | 0    | 2    | -    | -    | -     | 0    | 0    | 
+|rp_scope_calib       | (PCIN>>17)+A''*B     | 17     | 13     | -      | -      | 48     | 2    | 0    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | A*B2                 | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | A*B                  | 25     | 14     | -      | -      | 39     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | C'-A2*B              | 23     | 18     | 48     | -      | 48     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
+|osc_filter           | PCIN+A2:B2           | 30     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|osc_filter           | (A*B2)'              | 25     | 17     | -      | -      | 42     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|biquad_section       | (A2*(B:0x2a))'       | 14     | 7      | -      | -      | 21     | 1    | 0    | -    | -    | -     | 1    | 0    | 
+|biquad_section       | PCIN+(A''*(B:0x2a))' | 14     | 7      | -      | -      | 30     | 2    | 0    | -    | -    | -     | 1    | 0    | 
+|red_pitaya_dsp_tube  | ((A:0x7703)*B2)'     | 13     | 16     | -      | -      | 29     | 1    | 0    | -    | -    | -     | 1    | 0    | 
+|red_pitaya_dsp_tube  | C+(A2*(B:0x7703))'   | 18     | 16     | 45     | -      | 45     | 1    | 0    | 0    | -    | -     | 1    | 0    | 
+|biquad_section       | PCIN+A:B+(C:0x0)'    | 12     | 18     | 21     | -      | -1     | 0    | 0    | 1    | -    | -     | 0    | 0    | 
+|A_multiplier         | ((A:0x3fff0950)*B)'  | 13     | 17     | -      | -      | 30     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|A_multiplier         | C+(A*(B:0x30950))'   | 18     | 17     | 45     | -      | 45     | 0    | 0    | 0    | -    | -     | 1    | 0    | 
+|red_pitaya_pid_block | C'+((D-A)*B)'        | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_pid_block | C'+((D-A)*B)'        | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_pid_block | C'+((D-A)*B)'        | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_pid_block | C'+((D-A)*B)'        | 14     | 14     | 32     | 14     | 33     | 0    | 0    | 1    | 0    | 1     | 1    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_pid_block | (D-A)*B              | 14     | 14     | -      | 14     | 29     | 0    | 0    | -    | 0    | 1     | 0    | 0    | 
+|red_pitaya_asg_ch    | (A*B2)'              | 15     | 14     | -      | -      | 29     | 0    | 1    | -    | -    | -     | 1    | 0    | 
+|red_pitaya_asg_ch    | (A*B2)'              | 15     | 14     | -      | -      | 29     | 0    | 1    | -    | -    | -     | 1    | 0    | 
++---------------------+----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
 
 Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
 ---------------------------------------------------------------------------------
@@ -1513,13 +1553,13 @@ Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-3321] set_false_path : Empty to list for constraint at line 70 of C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/constrs_1/imports/RedPitaya-FPGA-master/prj/V0.94/sdc/red_pitaya.xdc. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/constrs_1/imports/RedPitaya-FPGA-master/prj/V0.94/sdc/red_pitaya.xdc:70]
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:03:21 ; elapsed = 00:03:41 . Memory (MB): peak = 1145.438 ; gain = 142.465
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:06 ; elapsed = 00:01:08 . Memory (MB): peak = 1169.246 ; gain = 156.555
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:03:33 ; elapsed = 00:03:53 . Memory (MB): peak = 1172.242 ; gain = 169.270
+Finished Timing Optimization : Time (s): cpu = 00:01:09 ; elapsed = 00:01:11 . Memory (MB): peak = 1198.398 ; gain = 185.707
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -1556,151 +1596,6 @@ Finished ROM, RAM, DSP and Shift Register Reporting
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
-Found timing loop:
-     0: i_7123/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7123/I0 (LUT2)
-     2: i_7053/O[0] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7053/S[0] (CARRY4)
-     4: i_7123/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7123"
-Found timing loop:
-     0: i_7119/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7119/I0 (LUT2)
-     2: i_7052/O[0] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7052/S[0] (CARRY4)
-     4: i_7119/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7119"
-Found timing loop:
-     0: i_7115/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7115/I0 (LUT2)
-     2: i_7051/O[0] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7051/S[0] (CARRY4)
-     4: i_7115/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7115"
-Found timing loop:
-     0: i_7111/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7111/I0 (LUT2)
-     2: i_7111/O (LUT2)
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7111"
-Found timing loop:
-     0: i_7112/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7112/I0 (LUT2)
-     2: i_7050/O[1] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7050/S[1] (CARRY4)
-     4: i_7112/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7112"
-Found timing loop:
-     0: i_7113/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7113/I0 (LUT2)
-     2: i_7050/O[2] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7050/S[2] (CARRY4)
-     4: i_7113/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7113"
-Found timing loop:
-     0: i_7114/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7114/I0 (LUT2)
-     2: i_7050/O[3] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7050/S[3] (CARRY4)
-     4: i_7114/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7114"
-Found timing loop:
-     0: i_7116/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7116/I0 (LUT2)
-     2: i_7051/O[1] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7051/S[1] (CARRY4)
-     4: i_7116/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7116"
-Found timing loop:
-     0: i_7117/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7117/I0 (LUT2)
-     2: i_7051/O[2] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7051/S[2] (CARRY4)
-     4: i_7117/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7117"
-Found timing loop:
-     0: i_7118/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7118/I0 (LUT2)
-     2: i_7051/O[3] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7051/S[3] (CARRY4)
-     4: i_7118/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7118"
-Found timing loop:
-     0: i_7120/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7120/I0 (LUT2)
-     2: i_7052/O[1] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7052/S[1] (CARRY4)
-     4: i_7120/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7120"
-Found timing loop:
-     0: i_7121/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7121/I0 (LUT2)
-     2: i_7052/O[2] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7052/S[2] (CARRY4)
-     4: i_7121/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7121"
-Found timing loop:
-     0: i_7122/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: i_7122/I0 (LUT2)
-     2: i_7052/O[3] (CARRY4)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     3: i_7052/S[3] (CARRY4)
-     4: i_7122/O (LUT2)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-Inferred a: "set_disable_timing -from I0 -to O i_7122"
-Found timing loop:
-     0: \adc_dat_reg[0][13] /Q (FD)
-      [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-     1: \adc_dat_reg[0][13] /Q (FD)
-CRITICAL WARNING: [Synth 8-295] found timing loop. [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:52]
-WARNING: [Synth 8-326] inferred exception to break timing loop: 'set_false_path -through i_7110/O'
 INFO: [Synth 8-7052] The timing for the instance i_scope/genblk1[0].i_acq_bram/adc_buf_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 INFO: [Synth 8-7052] The timing for the instance i_scope/genblk1[0].i_acq_bram/adc_buf_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 INFO: [Synth 8-7052] The timing for the instance i_scope/genblk1[0].i_acq_bram/adc_buf_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
@@ -1732,7 +1627,7 @@ INFO: [Synth 8-7052] The timing for the instance i_asg/chB/dac_buf_reg_4 (implem
 INFO: [Synth 8-7052] The timing for the instance i_asg/chB/dac_buf_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 INFO: [Synth 8-7052] The timing for the instance i_asg/chB/dac_buf_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:03:55 ; elapsed = 00:04:17 . Memory (MB): peak = 1233.508 ; gain = 230.535
+Finished Technology Mapping : Time (s): cpu = 00:01:14 ; elapsed = 00:01:17 . Memory (MB): peak = 1261.273 ; gain = 248.582
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -1751,100 +1646,37 @@ Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-4560] design has 12 instantiated BUFGs while the available bufg limit from the part is 8
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:04:08 ; elapsed = 00:04:31 . Memory (MB): peak = 1242.512 ; gain = 239.539
+Finished IO Insertion : Time (s): cpu = 00:01:18 ; elapsed = 00:01:21 . Memory (MB): peak = 1268.879 ; gain = 256.188
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:04:08 ; elapsed = 00:04:31 . Memory (MB): peak = 1242.512 ; gain = 239.539
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:18 ; elapsed = 00:01:21 . Memory (MB): peak = 1268.879 ; gain = 256.188
 ---------------------------------------------------------------------------------
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[13] with 1st driver pin 'tube_filter/dsp_o_reg[13]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[13] with 2nd driver pin 'fifo_i_1/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[12] with 1st driver pin 'tube_filter/dsp_o_reg[12]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[12] with 2nd driver pin 'fifo_i_1/O[0]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[11] with 1st driver pin 'tube_filter/dsp_o_reg[11]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[11] with 2nd driver pin 'fifo_i_2/O[3]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[10] with 1st driver pin 'tube_filter/dsp_o_reg[10]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[10] with 2nd driver pin 'fifo_i_2/O[2]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[9] with 1st driver pin 'tube_filter/dsp_o_reg[9]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[9] with 2nd driver pin 'fifo_i_2/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[8] with 1st driver pin 'tube_filter/dsp_o_reg[8]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[8] with 2nd driver pin 'fifo_i_2/O[0]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[7] with 1st driver pin 'tube_filter/dsp_o_reg[7]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[7] with 2nd driver pin 'fifo_i_3/O[3]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[6] with 1st driver pin 'tube_filter/dsp_o_reg[6]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[6] with 2nd driver pin 'fifo_i_3/O[2]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[5] with 1st driver pin 'tube_filter/dsp_o_reg[5]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[5] with 2nd driver pin 'fifo_i_3/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[4] with 1st driver pin 'tube_filter/dsp_o_reg[4]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[4] with 2nd driver pin 'fifo_i_3/O[0]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[3] with 1st driver pin 'tube_filter/dsp_o_reg[3]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[3] with 2nd driver pin 'fifo_i_4/O[3]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[2] with 1st driver pin 'tube_filter/dsp_o_reg[2]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[2] with 2nd driver pin 'fifo_i_4/O[2]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[1] with 1st driver pin 'tube_filter/dsp_o_reg[1]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[1] with 2nd driver pin 'fifo_i_4/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[0] with 1st driver pin 'tube_filter/dsp_o_reg[0]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v:72]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin dsp_o_tube[0] with 2nd driver pin 'fifo_i_4/O[0]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin adc_dat_reg_n_0_[0][13] with 1st driver pin 'adc_dat_reg[0][13]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin adc_dat_reg_n_0_[0][13] with 2nd driver pin 'fifo_i_1__0/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_1__0_n_7 with 1st driver pin 'fifo_i_1__0/O[0]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_1__0_n_7 with 2nd driver pin 'adc_dat_reg[0][12]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_4 with 1st driver pin 'fifo_i_2__0/O[3]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_4 with 2nd driver pin 'adc_dat_reg[0][11]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_5 with 1st driver pin 'fifo_i_2__0/O[2]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_5 with 2nd driver pin 'adc_dat_reg[0][10]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_6 with 1st driver pin 'fifo_i_2__0/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_6 with 2nd driver pin 'adc_dat_reg[0][9]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_7 with 1st driver pin 'fifo_i_2__0/O[0]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_2__0_n_7 with 2nd driver pin 'adc_dat_reg[0][8]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_4 with 1st driver pin 'fifo_i_3__0/O[3]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_4 with 2nd driver pin 'adc_dat_reg[0][7]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_5 with 1st driver pin 'fifo_i_3__0/O[2]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_5 with 2nd driver pin 'adc_dat_reg[0][6]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_6 with 1st driver pin 'fifo_i_3__0/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_6 with 2nd driver pin 'adc_dat_reg[0][5]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_7 with 1st driver pin 'fifo_i_3__0/O[0]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_3__0_n_7 with 2nd driver pin 'adc_dat_reg[0][4]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_4__0_n_4 with 1st driver pin 'fifo_i_4__0/O[3]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_4__0_n_4 with 2nd driver pin 'adc_dat_reg[0][3]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_4__0_n_5 with 1st driver pin 'fifo_i_4__0/O[2]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_4__0_n_5 with 2nd driver pin 'adc_dat_reg[0][2]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_4__0_n_6 with 1st driver pin 'fifo_i_4__0/O[1]' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_4__0_n_6 with 2nd driver pin 'adc_dat_reg[0][1]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_5_n_0 with 1st driver pin 'fifo_i_5/O' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin fifo_i_5_n_0 with 2nd driver pin 'adc_dat_reg[0][0]/Q' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv:440]
-
-Report Check Netlist: 
-+------+------------------+-------+---------+-------+------------------+
-|      |Item              |Errors |Warnings |Status |Description       |
-+------+------------------+-------+---------+-------+------------------+
-|1     |multi_driven_nets |      0|       28|Failed |Multi driven nets |
-+------+------------------+-------+---------+-------+------------------+
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:04:15 ; elapsed = 00:04:38 . Memory (MB): peak = 1242.512 ; gain = 239.539
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:19 ; elapsed = 00:01:22 . Memory (MB): peak = 1268.879 ; gain = 256.188
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:04:15 ; elapsed = 00:04:38 . Memory (MB): peak = 1242.512 ; gain = 239.539
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:19 ; elapsed = 00:01:22 . Memory (MB): peak = 1268.879 ; gain = 256.188
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:04:16 ; elapsed = 00:04:40 . Memory (MB): peak = 1243.910 ; gain = 240.938
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:19 ; elapsed = 00:01:23 . Memory (MB): peak = 1268.879 ; gain = 256.188
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:04:16 ; elapsed = 00:04:40 . Memory (MB): peak = 1243.910 ; gain = 240.938
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:19 ; elapsed = 00:01:23 . Memory (MB): peak = 1268.879 ; gain = 256.188
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -1881,14 +1713,13 @@ Report BlackBoxes:
 +------+----------------------------------+----------+
 |      |BlackBox name                     |Instances |
 +------+----------------------------------+----------+
-|1     |fifo_generator_tube               |         2|
-|2     |sync_fifo                         |         2|
-|3     |asg_dat_fifo                      |         2|
-|4     |system_axi_protocol_converter_0_0 |         1|
-|5     |system_axi_register_slice_0_0     |         1|
-|6     |system_proc_sys_reset_0           |         1|
-|7     |system_processing_system7_0       |         1|
-|8     |system_xadc_0                     |         1|
+|1     |sync_fifo                         |         2|
+|2     |asg_dat_fifo                      |         2|
+|3     |system_axi_protocol_converter_0_0 |         1|
+|4     |system_axi_register_slice_0_0     |         1|
+|5     |system_proc_sys_reset_0           |         1|
+|6     |system_processing_system7_0       |         1|
+|7     |system_xadc_0                     |         1|
 +------+----------------------------------+----------+
 
 Report Cell Usage: 
@@ -1897,60 +1728,57 @@ Report Cell Usage:
 +------+--------------------------------+------+
 |1     |asg_dat_fifo                    |     1|
 |2     |asg_dat_fifo_                   |     1|
-|3     |fifo_generator_tube             |     1|
-|4     |fifo_generator_tube_            |     1|
-|5     |sync_fifo                       |     1|
-|6     |sync_fifo_                      |     1|
-|7     |system_axi_protocol_converter_0 |     1|
-|8     |system_axi_register_slice_0     |     1|
-|9     |system_proc_sys_reset           |     1|
-|10    |system_processing_system7       |     1|
-|11    |system_xadc                     |     1|
-|12    |BUFG                            |    12|
-|13    |BUFIO                           |     1|
-|14    |BUFR                            |     1|
-|15    |CARRY4                          |   722|
-|16    |DNA_PORT                        |     1|
-|17    |DSP48E1                         |    16|
-|25    |ISERDESE2                       |     1|
-|26    |LUT1                            |   572|
-|27    |LUT2                            |   941|
-|28    |LUT3                            |  1361|
-|29    |LUT4                            |  1017|
-|30    |LUT5                            |   955|
-|31    |LUT6                            |  2135|
-|32    |MUXF7                           |    37|
-|33    |MUXF8                           |     1|
-|34    |ODDR                            |    21|
-|36    |OSERDESE2                       |     1|
-|37    |PLLE2_ADV                       |     1|
-|38    |RAM32M                          |    62|
-|39    |RAMB36E1                        |    30|
-|41    |SRL16E                          |   210|
-|42    |SRLC32E                         |     2|
-|43    |FDCE                            |    17|
-|44    |FDRE                            |  8009|
-|45    |FDSE                            |   194|
-|46    |LD                              |    17|
-|47    |IBUF                            |    38|
-|48    |IBUFDS                          |     3|
-|49    |IOBUF                           |    16|
-|50    |OBUF                            |    33|
-|51    |OBUFDS                          |     2|
+|3     |sync_fifo                       |     1|
+|4     |sync_fifo_                      |     1|
+|5     |system_axi_protocol_converter_0 |     1|
+|6     |system_axi_register_slice_0     |     1|
+|7     |system_proc_sys_reset           |     1|
+|8     |system_processing_system7       |     1|
+|9     |system_xadc                     |     1|
+|10    |BUFG                            |    12|
+|11    |BUFIO                           |     1|
+|12    |BUFR                            |     1|
+|13    |CARRY4                          |   716|
+|14    |DNA_PORT                        |     1|
+|15    |DSP48E1                         |    21|
+|27    |ISERDESE2                       |     1|
+|28    |LUT1                            |   632|
+|29    |LUT2                            |   898|
+|30    |LUT3                            |  1258|
+|31    |LUT4                            |   999|
+|32    |LUT5                            |   945|
+|33    |LUT6                            |  2063|
+|34    |MUXF7                           |    24|
+|35    |ODDR                            |    21|
+|37    |OSERDESE2                       |     1|
+|38    |PLLE2_ADV                       |     1|
+|39    |RAM32M                          |    62|
+|40    |RAMB36E1                        |    30|
+|42    |SRL16E                          |   210|
+|43    |SRLC32E                         |     2|
+|44    |FDCE                            |    17|
+|45    |FDRE                            |  7940|
+|46    |FDSE                            |   194|
+|47    |LD                              |    17|
+|48    |IBUF                            |    38|
+|49    |IBUFDS                          |     3|
+|50    |IOBUF                           |    16|
+|51    |OBUF                            |    33|
+|52    |OBUFDS                          |     2|
 +------+--------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:04:17 ; elapsed = 00:04:40 . Memory (MB): peak = 1243.910 ; gain = 240.938
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:19 ; elapsed = 00:01:23 . Memory (MB): peak = 1268.879 ; gain = 256.188
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 70 critical warnings and 4 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:03:59 ; elapsed = 00:04:33 . Memory (MB): peak = 1243.910 ; gain = 109.527
-Synthesis Optimization Complete : Time (s): cpu = 00:04:17 ; elapsed = 00:04:41 . Memory (MB): peak = 1243.910 ; gain = 240.938
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:08 ; elapsed = 00:01:18 . Memory (MB): peak = 1268.879 ; gain = 133.863
+Synthesis Optimization Complete : Time (s): cpu = 00:01:20 ; elapsed = 00:01:23 . Memory (MB): peak = 1268.879 ; gain = 256.188
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.767 . Memory (MB): peak = 1252.156 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 930 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.185 . Memory (MB): peak = 1276.973 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 915 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 1 inverter(s) to 1 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1259.203 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1284.059 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 97 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 16 instances
@@ -1959,12 +1787,11 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 62 instances
 
 INFO: [Common 17-83] Releasing license: Synthesis
-272 Infos, 148 Warnings, 70 Critical Warnings and 0 Errors encountered.
+272 Infos, 149 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:04:34 ; elapsed = 00:05:32 . Memory (MB): peak = 1259.203 ; gain = 256.230
+synth_design: Time (s): cpu = 00:01:26 ; elapsed = 00:01:31 . Memory (MB): peak = 1284.059 ; gain = 271.367
 WARNING: [Constraints 18-5210] No constraints selected for write.
 Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
 INFO: [Common 17-1381] The checkpoint 'C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.runs/synth_1/red_pitaya_top.dcp' has been generated.
-write_checkpoint: Time (s): cpu = 00:00:12 ; elapsed = 00:00:11 . Memory (MB): peak = 1259.203 ; gain = 0.000
 INFO: [runtcl-4] Executing : report_utilization -file red_pitaya_top_utilization_synth.rpt -pb red_pitaya_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Jul 27 18:55:32 2026...
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 13:36:15 2026...

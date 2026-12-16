@@ -21,152 +21,143 @@
 
 
 module biquad_section #(
-        parameter signed [31:0] B0 = 0,
-        parameter signed [31:0] B1 = 0,
-        parameter signed [31:0] B2 = 0,
-        parameter signed [31:0] A1 = 0,
-        parameter signed [31:0] A2 = 0,
-        parameter signed shift = 29
+        parameter signed [6:0] B_coefficient_size                           = 0,
+        parameter signed [B_coefficient_size - 1:0] B0                      = 0,
+        parameter signed [B_coefficient_size - 1:0] B1                      = 0,
+        parameter signed [B_coefficient_size - 1:0] B2                      = 0,
+        parameter signed [6:0]                      B_product_register_size = 0,
+        parameter signed [6:0]                      A_coefficient_size      = 0,
+        parameter signed [A_coefficient_size - 1:0] A1                      = 0,
+        parameter signed [A_coefficient_size - 1:0] A2 = 0,
+        parameter signed [6:0]                      A_product_register_size = 0,
+        parameter signed [6:0]                      u_register_size         = 0,
+        parameter signed [6:0]                      scale = 0
     )(
-        input wire clk_i,
-        input wire reset_i,
-        input wire signed [13:0] x_i, // x[n]
-        output wire signed [13:0] y_o //y[n]
-        
-        ///////////////////////////////////////////////////////////////////////
-        // Debug
-        ,
-        output wire signed [51:0] sum,
-        output wire signed [51:0] scaled_sum,
-        output wire signed [13:0] x_input,
-        output wire signed [13:0] x_input_d1,
-        output wire signed [13:0] x_input_d2,
-        output wire signed [13:0] y_output,
-        output wire signed [13:0] y_output_d1,
-        output wire signed [13:0] y_output_d2,
-        output wire signed [49:0] b0_product_out,
-        output wire signed [49:0] b1_product_out,
-        output wire signed [49:0] b2_product_out,
-        output wire signed [49:0] a1_product_out,
-        output wire signed [49:0] a2_product_out
-        ///////////////////////////////////////////////////////////////////////
+        input  wire               w_clk_i,
+        input  wire               w_reset_i,
+        input  wire signed [13:0] w_x_i,     // x[n]
+        output wire signed [13:0] w_y_o      // y[n]
     );
     
-    // Biquad delay variables
-    reg signed [13:0] x_d1;
-    reg signed [13:0] x_d2;
-    wire signed [51:0] y_d1; // y[n-1] stores scaled version of raw sum
-    reg signed [51:0] y_d2;
+    // Delay registers
+    reg  signed [13:0]                  r_x_z1;
+    reg  signed [13:0]                  r_x_z2;
+    wire signed [u_register_size - 1:0] w_u_z1;
+    reg  signed [u_register_size - 1:0] r_u_z2;
     
     // Product registers
-    reg signed [49:0] B0_product;
-    reg signed [49:0] B1_product;
-    reg signed [49:0] B2_product;
-    // larger size to account for feedback term (y[n-1] y[n-2]) is much larger than the feedforward term (x[n], x[n-1], x[n-2])
-    // Size calculation: final bit size is original size (29) + shift to for accumulator
-    wire signed [83:0] A1_product;
-    wire signed [83:0] A2_product;
+    reg  signed [B_product_register_size - 1:0] r_B0_product;
+    reg  signed [B_product_register_size - 1:0] r_B1_product;
+    reg  signed [B_product_register_size - 1:0] r_B2_product;
+    wire signed [A_product_register_size - 1:0] w_A1_scaled_product;
+    wire signed [A_product_register_size - 1:0] w_A2_scaled_product;
     
-    // Extra registers used to store the scaled back version (back to raw_sum) of the A1 and A2 products
-    wire signed [54:0] A1_product_raw_sum_scale;
-    wire signed [54:0] A2_product_raw_sum_scale;
+    // Scaled A product register
+    wire signed [A_product_register_size - scale - 1:0] w_A1_product;
+    wire signed [A_product_register_size - scale - 1:0] w_A2_product;
     
-    // Extra registers used to store the satuarted products
-    wire signed [49:0] A1_product_raw_sum_scale_saturated;
-    wire signed [49:0] A2_product_raw_sum_scale_saturated;
+    // Raw product sum
+    wire signed [u_register_size - 1:0] w_u_z0;
+    reg  signed [u_register_size - scale - 1:0] r_u_z0_scaled;
     
-    // Raw sum
-    wire signed [51:0] raw_sum;
-    
-    // Scaled output (not saturated yet)
-    wire signed [51:0] scaled_y;
-    
-    // Final y_o (with saturation)
-    wire signed [13:0] y_o_final;
-    
-    mult_gen_0 a1_multiplier (
-      .CLK(clk_i),  // input wire CLK
-      .A(A1),      // input wire [31 : 0] A
-      .B(y_d1),      // input wire [51 : 0] B
-      .SCLR(!reset_i),
-      .P(A1_product)      // output wire [83 : 0] P
-    );
-    
-    mult_gen_0 a2_multiplier (
-      .CLK(clk_i),  // input wire CLK
-      .A(A2),      // input wire [31 : 0] A
-      .B(y_d2),      // input wire [51 : 0] B
-      .SCLR(!reset_i),
-      .P(A2_product)      // output wire [83 : 0] P
-    );
-    
-    always @(posedge clk_i) begin
-        if(!reset_i) begin
-            x_d1 <= 0;
-            x_d2 <= 0;
-            y_d2 <= 0;
-            B0_product <= 0;
-            B1_product <= 0;
-            B2_product <= 0;
+    always @(posedge w_clk_i) begin
+        if(w_reset_i) begin
+            // reset all registers
+            r_x_z1 <= 0;
+            r_x_z2 <= 0;
+            r_u_z2 <= 0;
+            
+            r_B0_product <= 0;
+            r_B1_product <= 0;
+            r_B2_product <= 0;
         end
         else begin
-            // Calculate products
-            B0_product <= B0 * x_i;
-            B1_product <= B1*x_d1;
-            B2_product <= B2*x_d2;
+            // Calculate products (pipelined)
+            r_B0_product <= B0 * w_x_i;
+            r_B1_product <= B1 * r_x_z1;
+            r_B2_product <= B2 * r_x_z2;
             
-            // Update previous values
-            x_d1 <= x_i;
-            x_d2 <= x_d1;
-            y_d2 <= y_d1;
+            // Update registers
+            r_x_z1 <= w_x_i;
+            r_x_z2 <= r_x_z1;
+            r_u_z2 <= w_u_z1;
+            
+            // pipeline final scaling
+            r_u_z0_scaled <= w_u_z0 >>> scale;
         end
     end
     
-    // Scale A1_proudct and A2_product back to raw_sum scale
-    assign A1_product_raw_sum_scale = A1_product >>> shift;
-    assign A2_product_raw_sum_scale = A2_product >>> shift;
+    wire        [16:0]                       w_u_z1_low;
+    wire signed [u_register_size - 17 - 1:0] w_u_z1_high;
     
-    // Saturation logic for the scaled products
-    assign A1_product_raw_sum_scale_saturated = (A1_product_raw_sum_scale > 55'sd562949953421311) ? 50'sd562949953421311 :
-                                           (A1_product_raw_sum_scale < -55'sd562949953421312) ? -50'sd562949953421312 :
-                                            A1_product_raw_sum_scale[49:0];
-    assign A2_product_raw_sum_scale_saturated = (A2_product_raw_sum_scale > 55'sd562949953421311) ? 50'sd562949953421311 :
-                                           (A2_product_raw_sum_scale < -55'sd562949953421312) ? -50'sd562949953421312 :
-                                            A2_product_raw_sum_scale[49:0];
+    // KEEP LOW TO 17 BITS
+    assign w_u_z1_low = w_u_z1[16:0];
+    assign w_u_z1_high = w_u_z1[u_register_size - 1:17];
     
-    // Summing up all products together
-    assign raw_sum = {{2{B0_product[49]}}, B0_product}
-                 + {{2{B1_product[49]}}, B1_product}
-                 + {{2{B2_product[49]}}, B2_product}
-                 - {{2{A1_product_raw_sum_scale_saturated[49]}}, A1_product_raw_sum_scale_saturated}
-                 - {{2{A2_product_raw_sum_scale_saturated[49]}}, A2_product_raw_sum_scale_saturated};
-                 
-    assign scaled_y = raw_sum >>> shift;
-                 
-    // Saturation logic for output y
-    assign y_o_final = (scaled_y > 52'sd8191)  ? 14'sd8191 :
-                     (scaled_y < -52'sd8192) ? -14'sd8192 : 
-                     scaled_y[13:0];
-                              
-    assign y_o = y_o_final;
+    A_multiplier #(
+        .register_high_size(u_register_size - 17),
+        .register_low_size(17), // KEEP INPUT SIZE TO 17 BITS
+        .multiplier_size(A_coefficient_size),
+        .product_register_size(A_product_register_size)
+    ) A1_multiplier (
+        .w_clk_i(w_clk_i),
+        .w_reset_i(w_reset_i),
+        .w_input_high(w_u_z1_high),
+        .w_input_low(w_u_z1_low),
+        .w_multiplier(A1),
+        .w_product(w_A1_scaled_product)
+    );
     
-    // Feeding back raw_sum for higher precision
-    assign y_d1 = raw_sum;
+    wire        [16:0]                       w_u_z2_low;
+    wire signed [u_register_size - 17 - 1:0] w_u_z2_high;
     
-    ///////////////////////////////////////////////////////////////////////
-    // Debug
-    assign sum = raw_sum;
-    assign scaled_sum = scaled_y;
-    assign x_input = x_i;
-    assign x_input_d1 = x_d1;
-    assign x_input_d2 = x_d2;
-    assign y_output = y_o;
-    assign y_output_d1 = y_d1;
-    assign y_output_d2 = y_d2;
-    assign b0_product_out = B0_product;
-    assign b1_product_out = B1_product;
-    assign b2_product_out = B2_product;
-    assign a1_product_out = A1_product_raw_sum_scale_saturated;
-    assign a2_product_out = A2_product_raw_sum_scale_saturated;
-    ///////////////////////////////////////////////////////////////////////
+    // KEEP LOW TO 17 BITS
+    assign w_u_z2_low = r_u_z2[16:0];
+    assign w_u_z2_high = r_u_z2[u_register_size - 1:17];
+    
+    A_multiplier #(
+        .register_high_size(u_register_size - 17),
+        .register_low_size(17), // KEEP INPUT SIZE TO 17 BITS
+        .multiplier_size(A_coefficient_size),
+        .product_register_size(A_product_register_size)
+    ) A2_multiplier (
+        .w_clk_i(w_clk_i),
+        .w_reset_i(w_reset_i),
+        .w_input_high(w_u_z2_high),
+        .w_input_low(w_u_z2_low),
+        .w_multiplier(A2),
+        .w_product(w_A2_scaled_product)
+    );
+    
+    // Scaling A product registers to original scale
+    saturation #(
+        .input_length(A_product_register_size - scale),
+        .output_length(A_product_register_size - scale)
+    ) w_A1_product_saturation (
+        .w_input_value(w_A1_scaled_product >>> scale),
+        .w_output_value(w_A1_product)
+    );
+    
+    saturation #(
+        .input_length(A_product_register_size - scale),
+        .output_length(A_product_register_size - scale)
+    ) w_A2_product_saturation (
+        .w_input_value(w_A2_scaled_product >>> scale),
+        .w_output_value(w_A2_product)
+    );
+    
+    // Calculating u[n] term
+    assign w_u_z0 = r_B0_product + r_B1_product + r_B2_product - w_A1_product - w_A2_product;
+    
+    // Update delay register
+    assign w_u_z1 = w_u_z0;
+    
+    // Saturating and scaling w_u_z0 back to original scale for output
+    saturation #(
+        .input_length(u_register_size - scale),
+        .output_length(14)
+    ) w_y_0_saturation (
+        .w_input_value(r_u_z0_scaled),
+        .w_output_value(w_y_o)
+    );
 endmodule

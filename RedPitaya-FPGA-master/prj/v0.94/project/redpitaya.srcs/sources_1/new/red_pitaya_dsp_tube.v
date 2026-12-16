@@ -27,21 +27,22 @@ module red_pitaya_dsp_tube(
         output wire signed [13:0] dsp_o
     );
     
-    // Stage 1 registers
-    wire signed [13:0] stage1_output;
-    wire signed [13:0] stage1_input = dsp_i;
-    
     biquad_section #(
-        .B0(34),
-        .B1(68),
-        .B2(34),
-        .A1(-1073360183),
-        .A2(536489407),
-        .shift(29)
-    ) stage1 (
-        .clk_i(clk_i),
-        .reset_i(reset_i),
-        .x_i(stage1_input),
-        .y_o(dsp_o)
+        .B_coefficient_size(7),
+        .B0(0),
+        .B1(42),
+        .B2(42),
+        .B_product_register_size(21),
+        .A_coefficient_size(17),
+        .A1(-63152),
+        .A2(30467),
+        .A_product_register_size(47),
+        .u_register_size(30),
+        .scale(15)
+    ) test_section (
+        .w_clk_i(clk_i),
+        .w_reset_i(reset_i),
+        .w_x_i(dsp_i),
+        .w_y_o(dsp_o)
     );
 endmodule

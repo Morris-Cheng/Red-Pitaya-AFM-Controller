@@ -70,6 +70,7 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param chipscope.maxJobs 2
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7z010clg400-1
 
@@ -107,6 +108,7 @@ read_verilog -library xil_defaultlib -sv {
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv
 }
 read_verilog -library xil_defaultlib {
+  C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/A_multiplier.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/axi_master.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/axi_wr_fifo.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v
@@ -118,7 +120,6 @@ read_verilog -library xil_defaultlib {
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy_rx.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy_test.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_daisy_tx.v
-  C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_data_register.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_stack.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/red_pitaya_dsp_tube.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/red_pitaya_hk.v
@@ -135,7 +136,7 @@ read_verilog -library xil_defaultlib {
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/rp_scope_cfg.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/rp_scope_com.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/rp_trig_src.v
-  C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/signal_add.v
+  C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v
 }
 read_ip -quiet C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/asg_dat_fifo/asg_dat_fifo.xci
 set_property used_in_implementation false [get_files -all c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/asg_dat_fifo/asg_dat_fifo.xdc]
@@ -158,10 +159,6 @@ set_property used_in_implementation false [get_files -all c:/RedPitaya-FPGA-mast
 set_property used_in_implementation false [get_files -all c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/ip/system_xadc_0/system_xadc_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/ip/system_xadc_0/system_xadc_0.xdc]
 set_property used_in_implementation false [get_files -all C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/bd/system/system_ooc.xdc]
-
-read_ip -quiet C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/fifo_generator_tube/fifo_generator_tube.xci
-set_property used_in_implementation false [get_files -all c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/fifo_generator_tube/fifo_generator_tube.xdc]
-set_property used_in_implementation false [get_files -all c:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/ip/fifo_generator_tube/fifo_generator_tube_ooc.xdc]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

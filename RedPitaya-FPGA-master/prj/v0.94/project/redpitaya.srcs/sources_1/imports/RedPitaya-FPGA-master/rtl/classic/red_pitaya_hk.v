@@ -52,18 +52,19 @@ module red_pitaya_hk #(
   output reg [DWE-1:0] exp_n_dir_o,  //
   input      [ 32-1:0] diag_i     ,
   output reg           can_on_o   ,
-  //DSP data streaming enable
-  output reg data_output_enable_o,
-  //FIFO decimation
-  output reg [16-1:0] fifo_decimation_o,
-  //FIFO output data tube
-  input [13:0] fifo_data_tube_i,
-  //FIFO output data stack
-  input [13:0] fifo_data_stack_i, 
-  // FIFO empty signal tube
-  input fifo_empty_tube_i,
-  // FIFO empty signal stack
-  input fifo_empty_stack_i,
+  
+//  //DSP data streaming enable
+//  output reg data_output_enable_o,
+//  //FIFO decimation
+//  output reg [16-1:0] fifo_decimation_o,
+//  //FIFO output data tube
+//  input [13:0] fifo_data_tube_i,
+//  //FIFO output data stack
+//  input [13:0] fifo_data_stack_i, 
+//  // FIFO empty signal tube
+//  input fifo_empty_tube_i,
+//  // FIFO empty signal stack
+//  input fifo_empty_stack_i,
 
   // System bus
   input      [ 32-1:0] sys_addr   ,  // bus address
@@ -177,8 +178,8 @@ if (rstn_i == 1'b0) begin
   exp_n_dat_o  <= {DWE{1'b0}};
   exp_n_dir_o  <= {DWE{1'b0}};
   can_on_o     <= 1'b0;
-  data_output_enable_o <= 1'b0;
-  fifo_decimation_o <= {16{1'b0}};
+//  data_output_enable_o <= 1'b0;
+//  fifo_decimation_o <= {16{1'b0}};
 end else if (sys_wen) begin
   if (sys_addr[19:0]==20'h0c)   digital_loop <= sys_wdata[1:0];
 
@@ -192,11 +193,11 @@ end else if (sys_wen) begin
 
   if (sys_addr[19:0]==20'h1000) daisy_mode_o <= sys_wdata[  3-1:0];
   
-  //Output enable signal to start shifting data into FIFO buffer
-  if(sys_addr[19:0] == 20'h01008) data_output_enable_o <= sys_wdata[0];
+//  //Output enable signal to start shifting data into FIFO buffer
+//  if(sys_addr[19:0] == 20'h01008) data_output_enable_o <= sys_wdata[0];
   
-  //Decimation rate for sampling data (number of cycles)
-  if(sys_addr[19:0] == 20'h0100C) fifo_decimation_o <= sys_wdata[15:0];
+//  //Decimation rate for sampling data (number of cycles)
+//  if(sys_addr[19:0] == 20'h0100C) fifo_decimation_o <= sys_wdata[15:0];
 end
 
 wire sys_en;
@@ -231,12 +232,12 @@ end else begin
 
     20'h01000: begin sys_ack <= sys_en;  sys_rdata <= {{32-  3{1'b0}}, daisy_mode_o}      ; end
     
-    20'h01008: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 1{1'b0}}, data_output_enable_o}  ; end  //address: 0x1008
-    20'h0100C: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 16{1'b0}}, fifo_decimation_o}    ; end  //address: 0x100C
-    20'h01010: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 13{1'b0}}, fifo_data_tube_i}; end //address: 0x1010
-    20'h01014: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 13{1'b0}}, fifo_data_stack_i}; end //address: 0x1014
-    20'h01018: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 1{1'b0}}, fifo_empty_tube_i}; end //address: 0x1018
-    20'h0101C: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 1{1'b0}}, fifo_empty_tube_i}; end //address: 0x101C
+//    20'h01008: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 1{1'b0}}, data_output_enable_o}  ; end  //address: 0x1008
+//    20'h0100C: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 16{1'b0}}, fifo_decimation_o}    ; end  //address: 0x100C
+//    20'h01010: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 13{1'b0}}, fifo_data_tube_i}; end //address: 0x1010
+//    20'h01014: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 13{1'b0}}, fifo_data_stack_i}; end //address: 0x1014
+//    20'h01018: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 1{1'b0}}, fifo_empty_tube_i}; end //address: 0x1018
+//    20'h0101C: begin sys_ack <= sys_en;  sys_rdata <= {{32 - 1{1'b0}}, fifo_empty_tube_i}; end //address: 0x101C
 
       default: begin sys_ack <= sys_en;  sys_rdata <=  32'h0                              ; end
   endcase
