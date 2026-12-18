@@ -21,47 +21,35 @@
 
 
 module A_multiplier #(
-        parameter [6:0] register_high_size   = 0,
-        parameter [6:0] register_low_size   = 0,
-        parameter [6:0] multiplier_size       = 0,
-        parameter [6:0] product_register_size = 0
+        parameter signed [2:0] base_2_coefficient_sign  = 0,
+        parameter        [3:0] base_2_coefficient_power = 0,
+        parameter        [6:0] remainder_size           = 0,
+        parameter signed [6:0] remainder                = 0,
+        parameter        [6:0] remainder_scale          = 0,
+        parameter        [6:0] multiplier_size          = 0,
+        parameter signed [6:0] final_product_size       = 0
     )(
-        input  wire                                      w_clk_i,
-        input  wire                                      w_reset_i,
-        input  wire signed [register_high_size - 1:0]    w_input_high,
-        input  wire        [register_low_size - 1:0]     w_input_low,
-        input  wire signed [multiplier_size - 1:0]       w_multiplier,
-        output wire signed [product_register_size - 1:0] w_product
+        input  wire                                   w_clk_i,
+        input  wire                                   w_reset_i,
+        input  wire signed [multiplier_size - 1:0]    w_multiplier,
+        output wire signed [final_product_size - 1:0] w_product
     );
     
-    // Registers storing the products from the high and low sections
-    reg signed [register_high_size + multiplier_size - 1:0] r_input_high_product;
-    reg signed [register_low_size + multiplier_size:0]      r_input_low_product;
-    
-    wire signed [product_register_size - 1:0] w_input_high_appended;
-    wire signed [product_register_size - 1:0] w_input_low_appended;
+    reg  signed [multiplier_size + base_2_coefficient_power:0]             r_base_2_product;
+    reg  signed [multiplier_size + remainder_size - 1:0]                   r_remainder_product;
+    wire signed [multiplier_size + remainder_size - multiplier_size - 1:0] w_scaled_remainder_product;
     
     always @(posedge w_clk_i) begin
         if(w_reset_i) begin
-            r_input_high_product <= 0;
-            r_input_low_product <= 0;
+            r_base_2_product <= 0;
+            r_remainder_product <= 0;
         end
         else begin
-            r_input_high_product <= w_input_high * w_multiplier;
-            // appending 1'b0 so w_input_low is read as a positive signed value
-            // $signed is used to turn the multiplication into a signed operation
-            r_input_low_product <= $signed({1'b0, w_input_low}) * w_multiplier;
-            
-            // adding the two sections to get the final output product (pipelined)
-            
+            r_base_2_product <= base_2_coefficient_sign * (w_multiplier <<< base_2_coefficient_power);
+            r_remainder_product <= w_multiplier * remainder;
         end
     end
     
-    // padding w_input_high with zeros at the back
-    assign w_input_high_appended = {r_input_high_product, {register_low_size{1'b0}}};
-    
-    // assigning w_input_low to w_low_section_padded, verilog handles sign extension padding
-    assign w_input_low_appended = r_input_low_product;
-    
-    assign w_product = w_input_high_appended + w_input_low_appended;
+    assign scaled_remainder_product = r_remainder_product >>> remainder_scale;
+    assign w_product = r_base_2_product + scaled_remainder_product;
 endmodule

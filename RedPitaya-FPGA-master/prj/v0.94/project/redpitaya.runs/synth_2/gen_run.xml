@@ -1182,9 +1182,9 @@
     <Step Id="synth_design"/>
   </Strategy>
   <BlockFileSet Type="BlockSrcs" Name="fifo_generator_tube"/>
-  <BlockFileSet Type="BlockSrcs" Name="system_processing_system7_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="system_proc_sys_reset_0"/>
   <BlockFileSet Type="BlockSrcs" Name="system_axi_register_slice_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_proc_sys_reset_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_processing_system7_0"/>
   <BlockFileSet Type="BlockSrcs" Name="system_xadc_0"/>
   <BlockFileSet Type="BlockSrcs" Name="system_axi_protocol_converter_0_0"/>
 </GenRun>

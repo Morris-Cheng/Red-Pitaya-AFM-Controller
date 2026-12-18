@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
-| Date         : Tue Dec 15 13:39:02 2026
+| Date         : Wed Dec 16 23:03:52 2026
 | Host         : LAPTOP-DSFFK1DP running 64-bit major release  (build 9200)
 | Command      : report_drc -file red_pitaya_top_drc_routed.rpt -pb red_pitaya_top_drc_routed.pb -rpx red_pitaya_top_drc_routed.rpx
 | Design       : red_pitaya_top
@@ -24,17 +24,17 @@ Table of Contents
       Design limits: <entire design considered>
            Ruledeck: default
              Max violations: <unlimited>
-             Violations found: 63
+             Violations found: 54
 +-----------+----------+-------------------------------------------------+------------+
 | Rule      | Severity | Description                                     | Violations |
 +-----------+----------+-------------------------------------------------+------------+
-| DPIP-1    | Warning  | Input pipelining                                | 13         |
-| DPOP-1    | Warning  | PREG Output pipelining                          | 9          |
+| DPIP-1    | Warning  | Input pipelining                                | 10         |
+| DPOP-1    | Warning  | PREG Output pipelining                          | 4          |
 | DPOP-2    | Warning  | MREG Output pipelining                          | 9          |
 | PDRC-153  | Warning  | Gated clock check                               | 1          |
 | PLIO-8    | Warning  | Placement Constraints Check for IO constraints  | 28         |
 | RTSTAT-10 | Warning  | No routable loads                               | 1          |
-| REQP-20   | Advisory | enum_AREG_0_connects_CEA1_GND_connects_CEA2_GND | 2          |
+| REQP-24   | Advisory | enum_BREG_0_connects_CEB1_GND_connects_CEB2_GND | 1          |
 +-----------+----------+-------------------------------------------------+------------+
 
 2. REPORT DETAILS
@@ -56,52 +56,37 @@ Related violations: <none>
 
 DPIP-1#4 Warning
 Input pipelining  
-DSP i_scope/genblk1[1].i_calib_ch/gain_calc_r1 input i_scope/genblk1[1].i_calib_ch/gain_calc_r1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+DSP i_scope/genblk1[0].i_dfilt1_ch/kk_mult_reg input i_scope/genblk1[0].i_dfilt1_ch/kk_mult_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
 Related violations: <none>
 
 DPIP-1#5 Warning
 Input pipelining  
-DSP i_scope/genblk1[1].i_calib_ch/gain_calc_r1__0 input i_scope/genblk1[1].i_calib_ch/gain_calc_r1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+DSP i_scope/genblk1[1].i_calib_ch/gain_calc_r1 input i_scope/genblk1[1].i_calib_ch/gain_calc_r1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
 Related violations: <none>
 
 DPIP-1#6 Warning
 Input pipelining  
-DSP i_scope/genblk1[1].i_dfilt1_ch/kk_mult_reg input i_scope/genblk1[1].i_dfilt1_ch/kk_mult_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+DSP i_scope/genblk1[1].i_calib_ch/gain_calc_r1__0 input i_scope/genblk1[1].i_calib_ch/gain_calc_r1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
 Related violations: <none>
 
 DPIP-1#7 Warning
 Input pipelining  
-DSP tube_filter/test_section/A1_multiplier/r_high_section_product_reg input tube_filter/test_section/A1_multiplier/r_high_section_product_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+DSP i_scope/genblk1[1].i_dfilt1_ch/kk_mult_reg input i_scope/genblk1[1].i_dfilt1_ch/kk_mult_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
 Related violations: <none>
 
 DPIP-1#8 Warning
 Input pipelining  
-DSP tube_filter/test_section/A1_multiplier/w_product input tube_filter/test_section/A1_multiplier/w_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+DSP tube_filter/test_section/r_A1_product_reg input tube_filter/test_section/r_A1_product_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
 Related violations: <none>
 
 DPIP-1#9 Warning
 Input pipelining  
-DSP tube_filter/test_section/A1_multiplier/w_product input tube_filter/test_section/A1_multiplier/w_product/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+DSP tube_filter/test_section/r_y_z0_scaled0__0 input tube_filter/test_section/r_y_z0_scaled0__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
 Related violations: <none>
 
 DPIP-1#10 Warning
 Input pipelining  
-DSP tube_filter/test_section/A2_multiplier/r_high_section_product_reg input tube_filter/test_section/A2_multiplier/r_high_section_product_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
-Related violations: <none>
-
-DPIP-1#11 Warning
-Input pipelining  
-DSP tube_filter/test_section/A2_multiplier/w_product input tube_filter/test_section/A2_multiplier/w_product/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
-Related violations: <none>
-
-DPIP-1#12 Warning
-Input pipelining  
-DSP tube_filter/test_section/w_u_z0__0 input tube_filter/test_section/w_u_z0__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
-Related violations: <none>
-
-DPIP-1#13 Warning
-Input pipelining  
-DSP tube_filter/test_section/w_u_z0__0 input tube_filter/test_section/w_u_z0__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+DSP tube_filter/test_section/r_y_z0_scaled0__0 input tube_filter/test_section/r_y_z0_scaled0__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
 Related violations: <none>
 
 DPOP-1#1 Warning
@@ -122,31 +107,6 @@ Related violations: <none>
 DPOP-1#4 Warning
 PREG Output pipelining  
 DSP i_scope/genblk1[1].i_dfilt1_ch/r3_sum__0 output i_scope/genblk1[1].i_dfilt1_ch/r3_sum__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
-Related violations: <none>
-
-DPOP-1#5 Warning
-PREG Output pipelining  
-DSP tube_filter/test_section/A1_multiplier/r_high_section_product_reg output tube_filter/test_section/A1_multiplier/r_high_section_product_reg/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
-Related violations: <none>
-
-DPOP-1#6 Warning
-PREG Output pipelining  
-DSP tube_filter/test_section/A1_multiplier/w_product output tube_filter/test_section/A1_multiplier/w_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
-Related violations: <none>
-
-DPOP-1#7 Warning
-PREG Output pipelining  
-DSP tube_filter/test_section/A2_multiplier/r_high_section_product_reg output tube_filter/test_section/A2_multiplier/r_high_section_product_reg/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
-Related violations: <none>
-
-DPOP-1#8 Warning
-PREG Output pipelining  
-DSP tube_filter/test_section/A2_multiplier/w_product output tube_filter/test_section/A2_multiplier/w_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
-Related violations: <none>
-
-DPOP-1#9 Warning
-PREG Output pipelining  
-DSP tube_filter/test_section/w_u_z0__0 output tube_filter/test_section/w_u_z0__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
 Related violations: <none>
 
 DPOP-2#1 Warning
@@ -191,7 +151,7 @@ Related violations: <none>
 
 DPOP-2#9 Warning
 MREG Output pipelining  
-DSP tube_filter/test_section/A2_multiplier/r_high_section_product_reg multiplier stage tube_filter/test_section/A2_multiplier/r_high_section_product_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+DSP tube_filter/test_section/r_A1_product_reg multiplier stage tube_filter/test_section/r_A1_product_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
 Related violations: <none>
 
 PDRC-153#1 Warning
@@ -341,26 +301,21 @@ Related violations: <none>
 
 RTSTAT-10#1 Warning
 No routable loads  
-26 net(s) have no routable loads. The problem bus(es) and/or net(s) are i_asg/chB/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwas.wsts/ENA_I,
-i_asg/chA/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwas.wsts/ENA_I,
+26 net(s) have no routable loads. The problem bus(es) and/or net(s) are i_asg/chA/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwas.wsts/ENA_I,
+i_asg/chB/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwas.wsts/ENA_I,
 i_asg/chB/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/rd_rst_reg[2:0],
-i_asg/chA/inst_axi_dac/inst_asg_dat_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/rd_rst_reg[2:0],
-i_asg/chA/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/rd_rst_reg[2:0],
 i_asg/chB/inst_axi_dac/inst_asg_dat_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/rd_rst_reg[2:0],
+i_asg/chA/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/rd_rst_reg[2:0],
+i_asg/chA/inst_axi_dac/inst_asg_dat_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/rd_rst_reg[2:0],
 i_asg/chB/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/wr_rst_reg[2:0],
-i_asg/chB/inst_axi_dac/inst_asg_dat_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/wr_rst_reg[2:0],
+i_asg/chA/inst_axi_dac/inst_asg_dat_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/wr_rst_reg[2:0],
 i_asg/chA/inst_axi_dac/inst_sync_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/wr_rst_reg[2:0],
-i_asg/chA/inst_axi_dac/inst_asg_dat_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/wr_rst_reg[2:0].
+i_asg/chB/inst_axi_dac/inst_asg_dat_fifo/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/wr_rst_reg[2:0].
 Related violations: <none>
 
-REQP-20#1 Advisory
-enum_AREG_0_connects_CEA1_GND_connects_CEA2_GND  
-tube_filter/test_section/A2_multiplier/r_high_section_product_reg: When DSP48E1 attribute AREG is set to 0, the CEA1 and CEA2 pins should be tied to GND to save power.
-Related violations: <none>
-
-REQP-20#2 Advisory
-enum_AREG_0_connects_CEA1_GND_connects_CEA2_GND  
-tube_filter/test_section/A2_multiplier/w_product: When DSP48E1 attribute AREG is set to 0, the CEA1 and CEA2 pins should be tied to GND to save power.
+REQP-24#1 Advisory
+enum_BREG_0_connects_CEB1_GND_connects_CEB2_GND  
+i_scope/genblk1[0].i_dfilt1_ch/kk_mult_reg: When DSP48E1 attribute BREG is set to 0, the CEB1 and CEB2 pins should be tied to GND to save power.
 Related violations: <none>
 
 

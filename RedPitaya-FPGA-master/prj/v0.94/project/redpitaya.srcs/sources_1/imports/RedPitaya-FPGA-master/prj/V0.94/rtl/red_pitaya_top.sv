@@ -701,10 +701,10 @@ red_pitaya_asg i_asg (
 //  DSP for Tube and Stack
 ////////////////////////////////////////////////////////////////////////////////
 red_pitaya_dsp_tube tube_filter (
-    .clk_i(dac_clk_1x),    //clock
-    .reset_i(dac_rst), //reset signal
-    .dsp_i(dsp_i_tube), //dsp input signal
-    .dsp_o(dsp_o_tube)  //dsp output signal
+    .w_clk_i(dac_clk_1x),    //clock
+    .w_reset_i(dac_rst), //reset signal
+    .w_dsp_i(dsp_i_tube), //dsp input signal
+    .w_dsp_o(dsp_o_tube)  //dsp output signal
 );
 
 red_pitaya_dsp_stack stack_filter (

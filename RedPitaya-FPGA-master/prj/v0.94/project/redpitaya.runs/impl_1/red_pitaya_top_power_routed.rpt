@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
-| Date             : Tue Dec 15 13:39:13 2026
+| Date             : Wed Dec 16 23:04:03 2026
 | Host             : LAPTOP-DSFFK1DP running 64-bit major release  (build 9200)
 | Command          : report_power -file red_pitaya_top_power_routed.rpt -pb red_pitaya_top_power_summary_routed.pb -rpx red_pitaya_top_power_routed.rpx
 | Design           : red_pitaya_top
@@ -30,11 +30,11 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.844        |
+| Total On-Chip Power (W)  | 1.843        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.712        |
-| Device Static (W)        | 0.133        |
+| Dynamic (W)              | 1.710        |
+| Device Static (W)        | 0.132        |
 | Effective TJA (C/W)      | 11.5         |
 | Max Ambient (C)          | 63.7         |
 | Junction Temperature (C) | 46.3         |
@@ -52,24 +52,24 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.051 |       16 |       --- |             --- |
-| Slice Logic              |     0.016 |    19110 |       --- |             --- |
-|   LUT as Logic           |     0.012 |     6348 |     17600 |           36.07 |
-|   CARRY4                 |     0.003 |      736 |      4400 |           16.73 |
-|   Register               |    <0.001 |     9462 |     35200 |           26.88 |
+| Clocks                   |     0.050 |       16 |       --- |             --- |
+| Slice Logic              |     0.016 |    19084 |       --- |             --- |
+|   LUT as Logic           |     0.012 |     6320 |     17600 |           35.91 |
+|   CARRY4                 |     0.003 |      723 |      4400 |           16.43 |
+|   Register               |    <0.001 |     9463 |     35200 |           26.88 |
 |   LUT as Distributed RAM |    <0.001 |      200 |      6000 |            3.33 |
 |   LUT as Shift Register  |    <0.001 |      176 |      6000 |            2.93 |
 |   F7/F8 Muxes            |    <0.001 |       24 |     17600 |            0.14 |
-|   Others                 |     0.000 |      446 |       --- |             --- |
-| Signals                  |     0.020 |    15558 |       --- |             --- |
+|   Others                 |     0.000 |      440 |       --- |             --- |
+| Signals                  |     0.020 |    15482 |       --- |             --- |
 | Block RAM                |     0.073 |       34 |        60 |           56.67 |
 | PLL                      |     0.097 |        1 |         2 |           50.00 |
-| DSPs                     |     0.014 |       21 |        80 |           26.25 |
-| I/O                      |     0.121 |       95 |       100 |           95.00 |
+| DSPs                     |     0.013 |       19 |        80 |           23.75 |
+| I/O                      |     0.122 |       95 |       100 |           95.00 |
 | XADC                     |     0.004 |        1 |       --- |             --- |
 | PS7                      |     1.315 |        1 |       --- |             --- |
-| Static Power             |     0.133 |          |           |                 |
-| Total                    |     1.844 |          |           |                 |
+| Static Power             |     0.132 |          |           |                 |
+| Total                    |     1.843 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -79,7 +79,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.185 |       0.176 |      0.009 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.183 |       0.174 |      0.009 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.067 |       0.059 |      0.008 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.024 |       0.023 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -165,15 +165,15 @@ Table of Contents
 +--------------------------------+-----------+
 | Name                           | Power (W) |
 +--------------------------------+-----------+
-| red_pitaya_top                 |     1.712 |
+| red_pitaya_top                 |     1.710 |
 |   i_asg                        |     0.064 |
 |     chA                        |     0.030 |
 |       inst_axi_dac             |     0.009 |
 |     chB                        |     0.030 |
 |       inst_axi_dac             |     0.009 |
-|   i_daisy                      |     0.036 |
+|   i_daisy                      |     0.035 |
 |     genblk1[0].i_OBUF_dat      |     0.004 |
-|     genblk3[0].i_test          |     0.002 |
+|     genblk3[0].i_test          |     0.001 |
 |     i_OBUF_clk                 |     0.025 |
 |     i_rx                       |     0.002 |
 |     i_tx                       |     0.001 |
@@ -186,7 +186,7 @@ Table of Contents
 |       dec_avg_div              |     0.001 |
 |     genblk1[0].i_dfilt1_ch     |     0.007 |
 |     genblk1[1].i_acq_bram      |     0.016 |
-|     genblk1[1].i_axi_sm        |     0.003 |
+|     genblk1[1].i_axi_sm        |     0.004 |
 |       i_wr0                    |     0.002 |
 |     genblk1[1].i_dec           |     0.002 |
 |       dec_avg_div              |     0.001 |
@@ -199,16 +199,15 @@ Table of Contents
 |     axi_master_1               |     0.001 |
 |     axi_master_2               |     0.001 |
 |     axi_master_3               |     0.001 |
-|     axi_slave_gp0              |     0.002 |
+|     axi_slave_gp0              |     0.003 |
 |     system_i                   |     1.338 |
 |       axi_protocol_converter_0 |     0.010 |
 |       axi_register_slice_0     |     0.002 |
-|       processing_system7       |     1.316 |
+|       processing_system7       |     1.317 |
 |       xadc                     |     0.008 |
 |   sys_bus_interconnect         |     0.002 |
-|   tube_filter                  |     0.007 |
-|     test_section               |     0.007 |
-|       A1_multiplier            |     0.003 |
+|   tube_filter                  |     0.005 |
+|     test_section               |     0.005 |
 +--------------------------------+-----------+
 
 

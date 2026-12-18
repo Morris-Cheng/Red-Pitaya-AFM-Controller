@@ -4,17 +4,13 @@ Running: C:/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 7a3441740e644ffc8
 Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
-WARNING: [VRFC 10-1324] repetition multiplier must be positive [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/saturation.v:32]
-WARNING: [VRFC 10-3091] actual bit length 47 differs from formal bit length 32 for port 'w_input_value' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v:137]
-WARNING: [VRFC 10-3091] actual bit length 47 differs from formal bit length 32 for port 'w_input_value' [C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v:145]
 Completed static elaboration
 Starting simulation data flow analysis
 Completed simulation data flow analysis
 Time Resolution for simulation is 1ps
-Compiling module xil_defaultlib.A_multiplier(register_high_size=...
 Compiling module xil_defaultlib.saturation(input_length=7'b01000...
-Compiling module xil_defaultlib.saturation(input_length=7'b01111...
 Compiling module xil_defaultlib.biquad_section(B_coefficient_siz...
+Compiling module xil_defaultlib.red_pitaya_dsp_tube
 Compiling module xil_defaultlib.top_tb
 Compiling module xil_defaultlib.glbl
 Built simulation snapshot top_tb_behav

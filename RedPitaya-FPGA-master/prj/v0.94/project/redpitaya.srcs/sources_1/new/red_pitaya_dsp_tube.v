@@ -21,11 +21,31 @@
 
 
 module red_pitaya_dsp_tube(
-        input wire clk_i,
-        input wire reset_i,
-        input wire signed [13:0] dsp_i,
-        output wire signed [13:0] dsp_o
+        input  wire               w_clk_i,
+        input  wire               w_reset_i,
+        input  wire signed [13:0] w_dsp_i,
+        output wire signed [13:0] w_dsp_o
     );
+    
+    reg [11:0] counter;
+    reg r_filter_enable;
+    
+    always @(posedge w_clk_i) begin
+        if(w_reset_i) begin
+            counter <= 0;
+            r_filter_enable <= 0;
+        end
+        else begin
+            if(counter >= 1023) begin
+                r_filter_enable <= 1;
+                counter <= 0;
+            end
+            else begin
+                r_filter_enable <= 0;
+                counter <= counter + 1;
+            end
+        end
+    end
     
     biquad_section #(
         .B_coefficient_size(7),
@@ -33,16 +53,19 @@ module red_pitaya_dsp_tube(
         .B1(42),
         .B2(42),
         .B_product_register_size(21),
+        
         .A_coefficient_size(17),
         .A1(-63152),
         .A2(30467),
-        .A_product_register_size(47),
-        .u_register_size(30),
+        .A_product_register_size(31),
+        
         .scale(15)
     ) test_section (
-        .w_clk_i(clk_i),
-        .w_reset_i(reset_i),
-        .w_x_i(dsp_i),
-        .w_y_o(dsp_o)
+        .w_clk_i(w_clk_i),
+        .w_reset_i(w_reset_i),
+        .w_x_i(w_dsp_i),
+        .w_filter_enable(r_filter_enable),
+        .w_y_o(w_dsp_o)
     );
+    
 endmodule

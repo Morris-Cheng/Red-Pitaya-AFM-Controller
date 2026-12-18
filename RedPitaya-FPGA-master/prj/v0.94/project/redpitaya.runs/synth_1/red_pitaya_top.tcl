@@ -71,6 +71,7 @@ proc create_report { reportName command } {
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param chipscope.maxJobs 2
+set_msg_config -id {Common 17-41} -limit 10000000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7z010clg400-1
 
@@ -108,7 +109,6 @@ read_verilog -library xil_defaultlib -sv {
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/prj/V0.94/rtl/red_pitaya_top.sv
 }
 read_verilog -library xil_defaultlib {
-  C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/A_multiplier.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/axi_master.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/imports/RedPitaya-FPGA-master/rtl/classic/axi_wr_fifo.v
   C:/RedPitaya-FPGA-master/RedPitaya-FPGA-master/prj/v0.94/project/redpitaya.srcs/sources_1/new/biquad_section.v

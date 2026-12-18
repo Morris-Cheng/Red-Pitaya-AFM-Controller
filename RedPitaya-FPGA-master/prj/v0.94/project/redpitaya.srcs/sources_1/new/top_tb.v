@@ -21,7 +21,7 @@
 
 
 module top_tb();
-    localparam NUM_SAMPLES = 500000;
+    localparam NUM_SAMPLES = 5000000;
 
     // Global clock
     reg adc_clk = 0;
@@ -31,23 +31,31 @@ module top_tb();
     reg signed [13:0] x_i = 0;
     wire signed [13:0] y_o;
     
-    biquad_section #(
-        .B_coefficient_size(7),
-        .B0(0),
-        .B1(42),
-        .B2(42),
-        .B_product_register_size(21),
-        .A_coefficient_size(17),
-        .A1(-63152),
-        .A2(30467),
-        .A_product_register_size(47),
-        .u_register_size(30),
-        .scale(15)
-    ) test_section (
-        .w_clk_i(adc_clk),
-        .w_reset_i(reset),
-        .w_x_i(x_i),
-        .w_y_o(y_o)
+//    biquad_section #(
+//        .B_coefficient_size(7),
+//        .B0(0),
+//        .B1(42),
+//        .B2(42),
+//        .B_product_register_size(21),
+        
+//        .A_coefficient_size(17),
+//        .A1(-63152),
+//        .A2(30467),
+//        .A_product_register_size(31),
+        
+//        .scale(15)
+//    ) test_section (
+//        .w_clk_i(adc_clk),
+//        .w_reset_i(reset),
+//        .w_x_i(x_i),
+//        .w_y_o(y_o)
+//    );
+
+    red_pitaya_dsp_tube tube_filter (
+        .w_clk_i(adc_clk),    //clock
+        .w_reset_i(reset), //reset signal
+        .w_dsp_i(x_i), //dsp input signal
+        .w_dsp_o(y_o)  //dsp output signal
     );
     
     reg signed [13:0] stimulus_mem [0:NUM_SAMPLES-1];
