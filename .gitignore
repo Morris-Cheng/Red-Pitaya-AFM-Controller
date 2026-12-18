@@ -1,0 +1,14 @@
+
+# Vivado simulation & build artifacts
+*.jou
+*.log
+*.str
+*.wdb
+*.hw/
+*.cache/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.srcs/**/*.sim/
+*.pb
+*.xpr.bak
