@@ -70,6 +70,9 @@ module biquad_section #(
             r_B2_product <= 0;
             r_A1_product <= 0;
             r_A2_product <= 0;
+            
+            r_y_z0_scaled <= 0;
+            r_y_z0 <= 0;
         end
         if(w_filter_enable) begin
             // only update registers when filter_enable is high

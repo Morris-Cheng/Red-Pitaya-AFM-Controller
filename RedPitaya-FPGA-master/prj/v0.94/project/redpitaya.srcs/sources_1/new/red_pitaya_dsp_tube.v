@@ -20,12 +20,14 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module red_pitaya_dsp_tube(
+module red_pitaya_dsp_tube (
         input  wire               w_clk_i,
         input  wire               w_reset_i,
         input  wire signed [13:0] w_dsp_i,
         output wire signed [13:0] w_dsp_o
     );
+    
+    localparam decimation_factor = 1024;
     
     reg [11:0] counter;
     reg r_filter_enable;
@@ -36,7 +38,7 @@ module red_pitaya_dsp_tube(
             r_filter_enable <= 0;
         end
         else begin
-            if(counter >= 1023) begin
+            if(counter >= decimation_factor - 1) begin
                 r_filter_enable <= 1;
                 counter <= 0;
             end
@@ -60,7 +62,7 @@ module red_pitaya_dsp_tube(
         .A_product_register_size(31),
         
         .scale(15)
-    ) test_section (
+    ) stage_1 (
         .w_clk_i(w_clk_i),
         .w_reset_i(w_reset_i),
         .w_x_i(w_dsp_i),

@@ -27,31 +27,18 @@ module top_tb();
     reg adc_clk = 0;
     always #4 adc_clk = ~adc_clk;
     
-    reg reset = 0;
-    reg signed [13:0] x_i = 0;
+    reg  reset = 0;
+    reg  signed [13:0] x_i = 0;
     wire signed [13:0] y_o;
-    
-//    biquad_section #(
-//        .B_coefficient_size(7),
-//        .B0(0),
-//        .B1(42),
-//        .B2(42),
-//        .B_product_register_size(21),
-        
-//        .A_coefficient_size(17),
-//        .A1(-63152),
-//        .A2(30467),
-//        .A_product_register_size(31),
-        
-//        .scale(15)
-//    ) test_section (
-//        .w_clk_i(adc_clk),
-//        .w_reset_i(reset),
-//        .w_x_i(x_i),
-//        .w_y_o(y_o)
+
+//    red_pitaya_dsp_tube tube_filter (
+//        .w_clk_i(adc_clk),    //clock
+//        .w_reset_i(reset), //reset signal
+//        .w_dsp_i(x_i), //dsp input signal
+//        .w_dsp_o(y_o)  //dsp output signal
 //    );
 
-    red_pitaya_dsp_tube tube_filter (
+    red_pitaya_dsp_stack  stack_filter (
         .w_clk_i(adc_clk),    //clock
         .w_reset_i(reset), //reset signal
         .w_dsp_i(x_i), //dsp input signal
@@ -83,14 +70,5 @@ module top_tb();
         repeat (10) @(negedge adc_clk);
 
         $finish;
-    
-//        @(posedge adc_clk);
-//        reset <= 0;
-//        @(posedge adc_clk);
-//        reset <= 1;
-//        @(posedge adc_clk);
-//        x_i <= 10;
-//        #50000;
-//        $finish;
     end
 endmodule

@@ -708,10 +708,10 @@ red_pitaya_dsp_tube tube_filter (
 );
 
 red_pitaya_dsp_stack stack_filter (
-    .clk_i(dac_clk_1x),   //clock
-    .reset_i(dac_rst), //reset signal
-    .dsp_i(dsp_i_tube), //dsp input signal  CHANGE: to dsp_i_stack in the future
-    .dsp_o(dsp_o_stack)  //dsp output signal
+    .w_clk_i(dac_clk_1x),    //clock
+    .w_reset_i(dac_rst), //reset signal
+    .w_dsp_i(dsp_i_stack), //dsp input signal
+    .w_dsp_o(dsp_o_stack)  //dsp output signal
 );
 
 ////////////////////////////////////////////////////////////////////////////////
